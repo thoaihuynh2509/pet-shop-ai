@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetVibe VN - Chăm Sóc Thú Cưng AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#eaedff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#d2d9f4",
+                      "primary-fixed": "#ffdbc9",
+                      "surface-container-highest": "#dae2fd",
+                      "on-primary-fixed": "#321200",
+                      "on-primary-container": "#682d00",
+                      "surface-tint": "#9a4600",
+                      "on-surface-variant": "#564338",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e1e0ff",
+                      "tertiary-fixed-dim": "#c0c1ff",
+                      "inverse-surface": "#283044",
+                      "surface-container-low": "#f2f3ff",
+                      "surface": "#faf8ff",
+                      "secondary-fixed": "#7df4ff",
+                      "on-background": "#131b2e",
+                      "background": "#faf8ff",
+                      "secondary": "#006970",
+                      "surface-variant": "#dae2fd",
+                      "secondary-fixed-dim": "#00dbe9",
+                      "on-error-container": "#93000a",
+                      "on-surface": "#131b2e",
+                      "on-secondary-fixed-variant": "#004f54",
+                      "tertiary": "#494bd6",
+                      "secondary-container": "#00eefc",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#9da0ff",
+                      "on-secondary-fixed": "#002022",
+                      "inverse-on-surface": "#eef0ff",
+                      "primary-fixed-dim": "#ffb68d",
+                      "primary": "#9a4600",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#2420b6",
+                      "surface-container-high": "#e2e7ff",
+                      "on-secondary": "#ffffff",
+                      "outline": "#8a7266",
+                      "on-secondary-container": "#00686f",
+                      "inverse-primary": "#ffb68d",
+                      "on-primary-fixed-variant": "#763300",
+                      "on-tertiary-fixed": "#07006c",
+                      "on-tertiary-fixed-variant": "#2f2ebe",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#faf8ff",
+                      "primary-container": "#ff8a3d",
+                      "outline-variant": "#ddc1b3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-lg": "48px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "stack-md": "24px",
+                      "margin-mobile": "20px",
+                      "stack-xs": "4px",
+                      "container-max": "1280px",
+                      "stack-sm": "12px",
+                      "margin-desktop": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-xl": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .ai-glow {
+            box-shadow: 0 8px 32px rgba(255, 138, 61, 0.08);
+        }
+        .ai-glow-focus:focus-within {
+            box-shadow: 0 0 0 2px rgba(255, 138, 61, 0.4), 0 8px 32px rgba(255, 138, 61, 0.15);
+            border-color: transparent;
+        }
+        .ai-gradient-text {
+            background: linear-gradient(135deg, #FF8A3D, #006970);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .ai-action-btn {
+            background: linear-gradient(135deg, #FF8A3D, #e6752d);
+            box-shadow: 0 4px 12px rgba(255, 138, 61, 0.2);
+        }
+      </style>
+</head>
+<body class="bg-surface-container-lowest text-on-background font-body-md min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar JSON Component -->
+<header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-xl shadow-sm border-b border-surface-container">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-2 hover:bg-surface-container-low transition-colors rounded-lg px-2 py-1 cursor-pointer active:scale-95 transition-transform duration-200">
+<span class="text-xl font-black text-primary tracking-tight font-headline-lg">PetVibe VN</span>
+</div>
+<!-- Desktop Navigation Links (Hidden on mobile) -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary font-bold font-body-md hover:bg-surface-container-low transition-colors px-3 py-2 rounded-lg" href="#">Trang Chủ</a>
+<a class="text-on-surface-variant font-body-md hover:bg-surface-container-low transition-colors px-3 py-2 rounded-lg" href="#">Cửa Hàng</a>
+<a class="text-on-surface-variant font-body-md hover:bg-surface-container-low transition-colors px-3 py-2 rounded-lg" href="#">Dịch Vụ</a>
+<a class="text-on-surface-variant font-body-md hover:bg-surface-container-low transition-colors px-3 py-2 rounded-lg" href="#">Hồ Sơ</a>
+<a class="text-on-surface-variant font-body-md hover:bg-surface-container-low transition-colors px-3 py-2 rounded-lg" href="#">Góc Tư Vấn</a>
+</nav>
+<div class="flex items-center gap-stack-sm text-primary">
+<button aria-label="notifications" class="p-2 rounded-full hover:bg-surface-container-low transition-colors active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button aria-label="smart_toy" class="p-2 rounded-full hover:bg-surface-container-low transition-colors active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">support_agent</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden border border-outline-variant ml-2">
+<img alt="Chủ nhân" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCZ9O4d5ZBu5g9mdlNlKw8YIXgUbG-1WO3TECO5yjq4AfLpeVvSranY_GZZMxw_BPuQvarntx1z8YG247R9gf5lW3CK2EqqgiqiniOkAP9rUxyyIpnZ0mkTWBOAcRIcK7EHV_I1_4CMAaXnBttN8eoGIZMkTvpmp6uKzeOi-fgYy8xBdDkMn-DcshYapy88hoz96qq7wXIHkPocwMldcNt8gNo3fSNVtpXDtAqnLz1s4RwzDeDB1-UfVD9rGKvVhVHqDX8oDrJEJ8"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-[100px] pb-[120px] max-w-[1280px] mx-auto px-gutter md:px-margin-desktop flex flex-col gap-stack-lg">
+<!-- Hero Section -->
+<section class="relative rounded-3xl overflow-hidden ai-glow flex flex-col md:flex-row items-center justify-between min-h-[500px] p-gutter md:p-stack-lg bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img alt="Cô gái Việt Nam mỉm cười ôm chú chó cưng" class="w-full h-full object-cover opacity-90 object-right" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBHyDNz2YYUCn8AkAU62_fhx-Bbyr9GN9jpc0v9ZM84eqAdtQGWwPu7GkLQ3V1S-Z0HNee96BduXbes2O5uMFE5O4VbAkNHbHnlIw3XvKxpaQbF1P2x3P6hEbspq1Ugd2gXGX3orHC9UI01NBp-9aWGFwvlV1MhRhMkhPkzrq77wDnRpEXDRbPV9rkL6GJ_2SEoHLXVupX-voBc-_9WNPrrymj7Lh11pdEiKsBJuIaUZjGYCWvgSoGId7geY0JbFiqIOHgdp2ePws"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest/95 via-surface-container-lowest/80 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full md:w-[60%] flex flex-col gap-stack-md">
+<div class="inline-flex items-center gap-2 bg-primary-container/10 text-primary px-3 py-1.5 rounded-full w-fit border border-primary-container/30">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-md text-label-md">Đồng hành cùng thú cưng Việt</span>
+</div>
+<h1 class="font-headline-xl text-[44px] leading-tight text-on-background">
+                    Yêu thương thú cưng bằng <span class="ai-gradient-text">Khoa học AI</span>.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                    Hỏi đáp trực tiếp cùng Trợ lý Bác sĩ Paws - chuyên gia AI am hiểu sâu sắc về thói quen và dinh dưỡng cho thú cưng tại Việt Nam.
+                </p>
+<div class="relative w-full max-w-lg mt-stack-sm ai-glow-focus rounded-2xl transition-all duration-300 bg-white shadow-sm border border-outline-variant/30">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-secondary">chat_bubble_outline</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4.5 bg-transparent border-none rounded-2xl font-body-md text-body-md text-on-surface focus:ring-0 placeholder:text-on-surface-variant/50" placeholder="Ví dụ: Bé mèo nhà mình hay bỏ ăn dạo này..." type="text"/>
+<div class="absolute inset-y-0 right-0 pr-2 flex items-center">
+<button class="ai-action-btn text-on-primary rounded-xl px-5 py-2.5 font-label-md text-label-md flex items-center gap-2 hover:brightness-110 transition-all active:scale-95">
+<span>Hỏi Bác sĩ</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVupSzNgGycXZwWajKsllsEZXypEBS_bStC4Kuzvos4JWbrqmygLw2eHTvU8KEA6oUc7x0Ta9StwHmPETTLWkriM19yCpzqk2T3amuC6RlbhH5j8ywXXRsjsuW4VTcNMAaMy4LBtoZT3HCiTWTSCc1vhIGU6h8nEkyTVqSQ5ArAgu7P_8IIleugoQhy2eVHAoW3aAR9ll2gA0Bx-OrxUb216IsV3UWbFvAIJ-Qo4UXW07JYZq6lRfFLpX9m0tIOPGmslYvHLEGwPE"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiplDKbO-9G0Gn1AG58XOeRzNlkpbNNth_7KEzDGBU09e_4PxGAQ2lvbzamyAeqnh4CEcN9bdjCq3cuAaAYJKkiruHGG1tJtaVshMMJQEm6nTXjiahfd0TkyKaRgiChOz5yYkPaYd5HtfpBVtvPeb9c1V66gGB5oukUeb1fbtXjne3GxNgna-qnTLcH_9KBfAPuM_ZC3R2Z-rhWgbqqq3KjumuaPk31tXDUm6eg7h0_2Zwpn8cGRMMYh-YIY6GYrU5USPUl_F25yQ"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAjnyvoaJ7YcEjweWkdS4Scc10bRhbEBuiJV8z79obVdp1TDp2fNAyMrDvUCwsUE73xbcRZ7YsIeiHK7YbVs_dwwsv51dxMalNCPSdrVzEaqfB5cFxygDtefHHbpRsFBlW91m1k49Hl-xwm8qj1qpOFB2BVuYn3QhMnEJ14cjJCYYfCYzx_HYiKRsca7sonP5jmusQebhVeYN3yWCwRdjt2M9nilFbcgzhN2Wk0ewbTDST0FYgQpQUOwiKxFq6gR7urBQqMKjjrlM"/>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Hơn 10,000+ Sen tin dùng</span>
+</div>
+</div>
+</section>
+<!-- AI Features Bento Grid -->
+<section class="flex flex-col gap-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Dịch vụ Thông minh</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="glass-panel rounded-2xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group bg-surface-container-lowest">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">health_and_safety</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Chẩn đoán Sức khỏe</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Kiểm tra triệu chứng nhanh chóng, cảnh báo sớm các rủi ro bệnh lý thường gặp ở khí hậu nhiệt đới.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-surface-container flex items-center text-primary font-label-md text-label-md">
+                        Bắt đầu kiểm tra <span class="material-symbols-outlined text-[18px] ml-1">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="glass-panel rounded-2xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group bg-surface-container-lowest">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">set_meal</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Thực đơn Thiết kế</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tạo lịch ăn uống chuẩn khoa học dựa trên cân nặng, độ tuổi và mức độ hoạt động của từng bé.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-surface-container flex items-center text-secondary font-label-md text-label-md">
+                        Lên thực đơn <span class="material-symbols-outlined text-[18px] ml-1">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="glass-panel rounded-2xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group bg-surface-container-lowest">
+<div class="w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">photo_camera</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Nhận diện Giống AI</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Phân tích hình ảnh để xác định đặc điểm lai tạo, từ đó gợi ý cách chăm sóc lông và da phù hợp.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-surface-container flex items-center text-tertiary font-label-md text-label-md">
+                        Tải ảnh lên <span class="material-symbols-outlined text-[18px] ml-1">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Vet Assistant - Friendly Redesign -->
+<section class="bg-surface-container-low rounded-3xl p-0 overflow-hidden flex flex-col md:flex-row ai-glow border border-surface-container">
+<div class="md:w-5/12 relative min-h-[350px]">
+<img alt="Bác sĩ thú y mỉm cười" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnihOUy4vkU9rwuXIvYVGRjUdjNyWZ7ASD1R-ah2Bnaux5RNVKQTDFfJFKEd1OHf-YjZvoEef9ayWWCsm7nBfk19DDCoH4w3MzOttYQHIP_Kdzjx7PwU3Cfy4x1iYDiEIRikyZ2fWlXHvYdkgFePdNhOAd_qtTPOG-RwQWH1pmNwWYS6DWEnZTTzkkE8Jdi1y8kxNfMBDsFGTbJ4FhftqsxBttSH9QRDcUXhbOJo1e-99iI4rKXiFU0WWF2LRUXaBAf1M_06A-Wdk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/40 to-transparent"></div>
+<div class="absolute bottom-stack-md left-stack-md right-stack-md bg-white/95 backdrop-blur p-stack-sm rounded-2xl shadow-sm">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+</div>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-[#10B981] border-2 border-white rounded-full"></div>
+</div>
+<div>
+<div class="font-headline-md text-[18px] text-on-background">Bác sĩ Paws (AI)</div>
+<div class="font-body-sm text-[13px] text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#10B981]"></span> Luôn sẵn sàng hỗ trợ
+                            </div>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-7/12 p-gutter md:p-stack-lg flex flex-col justify-center bg-surface-container-lowest">
+<div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-3 py-1 rounded-full w-fit mb-4">
+<span class="material-symbols-outlined text-[16px]">forum</span>
+<span class="font-label-md text-[12px]">Trợ lý 24/7</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-stack-sm">Bác sĩ thú y bỏ túi của bạn</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                    Không chỉ là máy móc, Bác sĩ Paws được huấn luyện để thấu hiểu tâm lý thú cưng và đưa ra lời khuyên ấm áp, thiết thực nhất cho các gia đình Việt.
+                </p>
+<div class="space-y-stack-sm mb-stack-md flex flex-col">
+<div class="bg-surface-container-low rounded-2xl rounded-bl-sm p-4 inline-block text-on-surface font-body-md text-body-md max-w-[90%] shadow-sm border border-outline-variant/20">
+<p class="mb-2">Chào Mai, hôm qua trời mưa lạnh, bé cún Lu nhà mình có biểu hiện lười vận động phải không? Chắc do bé ngại lạnh đó.</p>
+<p>Mình khuyên bạn nên lót thêm một lớp mền mỏng vào chỗ ngủ của bé và pha chút nước ấm cho bé uống nhé.</p>
+</div>
+<div class="bg-primary/10 text-primary rounded-2xl rounded-br-sm p-4 inline-block font-body-md text-body-md max-w-[85%] self-end shadow-sm">
+                        Cảm ơn bác sĩ, Lu có vẻ thích nằm trên mền mới lắm. Có cần bổ sung thêm vitamin gì không ạ?
+                    </div>
+</div>
+<button class="ai-action-btn text-on-primary font-label-md text-[16px] py-3.5 px-8 rounded-xl shadow-sm transition-all w-fit flex items-center gap-2">
+                    Trò chuyện ngay <span class="material-symbols-outlined">chat</span>
+</button>
+</div>
+</section>
+<!-- Shop Section - Localized -->
+<section class="flex flex-col gap-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Góc Sản Phẩm Khuyên Dùng</h2>
+<a class="font-label-md text-label-md text-primary hover:text-primary/80 flex items-center" href="#">Xem tất cả <span class="material-symbols-outlined text-[18px] ml-1">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 hover:shadow-lg transition-all border border-surface-container relative group cursor-pointer">
+<div class="absolute top-4 left-4 z-10 bg-white/90 backdrop-blur-sm text-primary px-2.5 py-1 rounded-full font-label-sm text-[11px] flex items-center gap-1 shadow-sm border border-primary/20">
+<span class="material-symbols-outlined text-[14px]">stars</span> AI Đề xuất
+                    </div>
+<div class="aspect-square rounded-xl bg-surface-container-low overflow-hidden mb-1 relative">
+<img alt="Hạt Dinh Dưỡng" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeNEl9sJvmwqfSVExwQ_ClrcP7qdWSs_ZlUr7Kop5Wt5mMkImotUb1GLoPaPe75XpdQunndcpivV3b_ZdPm7mfFKmT0XL-77Fsny1jTyhkuHOZzMqrs3y4zkGk6TmcUI5PN88QlrNpeeXwW_8JBmQUM7V6A2nNdYnbRLZKrqT5oClERUIzLOEIx6hfM1aanwNWw5PFSDEX9rKdcykgs7NAvIregMnSUw4ACapivuUdeegNWdIPGkSVmdGpQxGPPoZqWaVH0TNr4Ts"/>
+</div>
+<div>
+<h4 class="font-headline-md text-[16px] text-on-background line-clamp-1 mb-1">Hạt Dinh Dưỡng Cao Cấp</h4>
+<p class="font-body-sm text-[13px] text-on-surface-variant line-clamp-1 mb-2">Hỗ trợ tiêu hóa, mượt lông</p>
+<div class="flex items-center justify-between">
+<p class="font-headline-md text-[18px] text-primary">350.000₫</p>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 hover:shadow-lg transition-all border border-surface-container relative group cursor-pointer">
+<div class="absolute top-4 left-4 z-10 bg-white/90 backdrop-blur-sm text-primary px-2.5 py-1 rounded-full font-label-sm text-[11px] flex items-center gap-1 shadow-sm border border-primary/20">
+<span class="material-symbols-outlined text-[14px]">stars</span> AI Đề xuất
+                    </div>
+<div class="aspect-square rounded-xl bg-surface-container-low overflow-hidden mb-1 relative">
+<img alt="Sữa Tắm" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx2KatHVq-yYeiEfE0ujiPdXHJzRb1A136J2Nj8atCbifsUdhWNFMuLdYu6-UqQ4AclrKMW6gmymad_b1q_9PZbx2VDHPszCK0QocDrvomUJ4OKDrQaMRdHkeK5RCpgxSV5AUbcO3-Hie7kVo_rdiReZLbaDeeccdnqlfcouUBJ1hOvDaqtHEaModpxjY2RuAbNSpYkw-aH3Qz49Q3_8IvOHik75ErDQhRRJmZYOXlayfSAWjM72FMZfhTn42c4W9-t5_YKksPE-A"/>
+</div>
+<div>
+<h4 class="font-headline-md text-[16px] text-on-background line-clamp-1 mb-1">Sữa Tắm Thảo Dược</h4>
+<p class="font-body-sm text-[13px] text-on-surface-variant line-clamp-1 mb-2">Ngừa rận, thơm lâu 7 ngày</p>
+<div class="flex items-center justify-between">
+<p class="font-headline-md text-[18px] text-primary">185.000₫</p>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 hover:shadow-lg transition-all border border-surface-container relative group cursor-pointer">
+<div class="aspect-square rounded-xl bg-surface-container-low overflow-hidden mb-1 relative">
+<img alt="Pate Mèo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9yiiKBsiVm8TVKVne2u5m7AdW91ZlaU4xrOcsBUMCigOLe_E75D330rjkfs-IFqcYS7aYYzQjJ2fREo41sPoBX5h8fEtrrVG36T0TlEwHFkgD3xdt1KA3NqgyOOVk8HR3oNGbzoUGVBo0bLYH0N8xQBrOOUcL8ppz9NK3dOzc2uKiuMTmKS0zW_2gI-X5-CeQMAPIuOX_3lqxk5U-aU2-3GnkAHlZCG64nQ3PCebm-blGOzo-LBeGCP5gWbhwJAUaKI3FrQJnOso"/>
+</div>
+<div>
+<h4 class="font-headline-md text-[16px] text-on-background line-clamp-1 mb-1">Pate Cá Ngừ Thạch</h4>
+<p class="font-body-sm text-[13px] text-on-surface-variant line-clamp-1 mb-2">Bổ sung Taurine cho mắt</p>
+<div class="flex items-center justify-between">
+<p class="font-headline-md text-[18px] text-primary">25.000₫</p>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 hover:shadow-lg transition-all border border-surface-container relative group cursor-pointer md:hidden lg:flex">
+<div class="absolute top-4 left-4 z-10 bg-[#10B981]/10 backdrop-blur-sm text-[#10B981] px-2.5 py-1 rounded-full font-label-sm text-[11px] flex items-center gap-1 shadow-sm border border-[#10B981]/20">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span> Bán Chạy
+                    </div>
+<div class="aspect-square rounded-xl bg-surface-container-low overflow-hidden mb-1 relative">
+<img alt="Đồ Chơi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNXf7HUqFsxV_0OkfK0lmopFOYSCEkgV1DNDZAmJw7eandKjJv1fxJplXTSM4_JHF-A3eoUZMzG2eGAW24Rz4YSilJSCvvv4dd-o2wLmxGqNYyvznIiDPX8ioopM7dP_f6b44HNTf4iJLgnO5piLfJ3xEF9bmg2cJzUM71qqR7QCgLAiTN6taDSCGrJJmG607QWKXpRhgdbOOyBFmw3NWugOOj1LtL9s14ttFJ9E-RTksraoDWpUhUmijZdCap0DgYizyhju6623w"/>
+</div>
+<div>
+<h4 class="font-headline-md text-[16px] text-on-background line-clamp-1 mb-1">Cần Câu Mèo Gắn Chuông</h4>
+<p class="font-body-sm text-[13px] text-on-surface-variant line-clamp-1 mb-2">Giúp bé xả stress hiệu quả</p>
+<div class="flex items-center justify-between">
+<p class="font-headline-md text-[18px] text-primary">45.000₫</p>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar JSON Component -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-2xl rounded-t-3xl border-t border-surface-container shadow-[0_-10px_40px_rgba(0,0,0,0.05)] z-50">
+<!-- Active Tab: Home -->
+<a class="flex flex-col items-center justify-center text-primary bg-primary/10 rounded-2xl px-4 py-2 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-[10px] font-semibold uppercase tracking-wider">Trang Chủ</span>
+</a>
+<!-- Inactive Tabs -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:text-primary transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">shopping_bag</span>
+<span class="font-label-sm text-[10px] font-semibold uppercase tracking-wider">Mua Sắm</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:text-primary transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">medical_services</span>
+<span class="font-label-sm text-[10px] font-semibold uppercase tracking-wider">Dịch Vụ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:text-primary transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">pets</span>
+<span class="font-label-sm text-[10px] font-semibold uppercase tracking-wider">Hồ Sơ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:text-primary transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">menu_book</span>
+<span class="font-label-sm text-[10px] font-semibold uppercase tracking-wider">Tư Vấn</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pet Profiles - PetVibe VN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#645d58",
+                        "inverse-surface": "#2a313d",
+                        "on-tertiary-container": "#433d38",
+                        "on-primary-fixed": "#321200",
+                        "primary-fixed": "#ffdbc9",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#564338",
+                        "on-primary-container": "#682d00",
+                        "surface": "#f9f9ff",
+                        "tertiary-container": "#b1a8a2",
+                        "on-tertiary-fixed": "#1f1b17",
+                        "surface-tint": "#9a4600",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#cec5be",
+                        "inverse-on-surface": "#ebf1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#006e6d",
+                        "tertiary-fixed": "#ebe1da",
+                        "surface-dim": "#d3daea",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#dce2f3",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#763300",
+                        "secondary": "#006a68",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "primary-fixed-dim": "#ffb68d",
+                        "outline-variant": "#ddc1b3",
+                        "surface-container": "#e7eefe",
+                        "primary": "#9a4600",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#ff8a3d",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e2e8f8",
+                        "inverse-primary": "#ffb68d",
+                        "background": "#f9f9ff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-variant": "#dce2f3",
+                        "on-surface": "#151c27",
+                        "on-secondary-fixed": "#00201f",
+                        "secondary-fixed-dim": "#77d6d4",
+                        "secondary-fixed": "#94f2f0",
+                        "outline": "#8a7266",
+                        "secondary-container": "#91f0ed",
+                        "on-background": "#151c27",
+                        "on-secondary-fixed-variant": "#00504f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "xs": "8px",
+                        "xl": "64px",
+                        "sm": "16px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "gutter": "24px",
+                        "margin": "20px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 8px 32px -8px rgba(154, 70, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md font-['Plus_Jakarta_Sans'] antialiased docked full-width top-0 z-50 border-b border-zinc-100 dark:border-zinc-800 shadow-[0_4px_20px_-4px_rgba(255,138,61,0.08)] sticky">
+<div class="flex justify-between items-center h-20 max-w-[1280px] mx-auto px-6">
+<div class="text-2xl font-extrabold tracking-tight text-orange-600 dark:text-orange-500 scale-95 active:scale-90 transition-transform">
+                PetVibe VN
+            </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Home</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Shop</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Services</a>
+<a class="text-orange-600 dark:text-orange-400 font-bold border-b-2 border-orange-500 pb-1 scale-95 active:scale-90 transition-transform" href="#">Pet Profiles</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Advice</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-orange-500 dark:text-orange-400 hover:text-orange-600 transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary text-on-primary font-label-md px-6 py-2.5 rounded-full hover:bg-surface-tint transition-colors scale-95 active:scale-90 transition-transform">
+                    Book Now
+                </button>
+</div>
+</div>
+</header>
+<div class="flex flex-1 max-w-[1280px] w-full mx-auto pb-xl">
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col bg-zinc-50 dark:bg-zinc-950 font-['Plus_Jakarta_Sans'] text-sm rounded-2xl h-[calc(100vh-120px)] w-64 ml-6 mt-6 border border-zinc-200/50 dark:border-zinc-800/50 shadow-sm sticky top-[104px]">
+<div class="p-6 border-b border-zinc-200/50 flex items-center gap-4">
+<img alt="User profile avatar" class="w-12 h-12 rounded-full object-cover border-2 border-primary-container" data-alt="A close-up portrait of a friendly young Vietnamese man with a warm smile, wearing a casual light-colored shirt. The background is softly blurred. High quality, well-lit, professional photography style suitable for a modern app user profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArtjc-zvwybf6sbW6Y_NnLeqPHEgH8a8TXKSyMRrl54XNUQZuIcQ8AIoLmOdmvRoDiD_2B3dCums9vELxO4UnlV-PuAllerW56BqMQtVf8wKIZr7rywtbLBBVS5NLW7jvX2lm98j0_YTlMFlc9VmDK8OynK5lesjjsEOz-XzLXig7G4Wqqu0WK3o_S_RQ6feLRYgKC208pJgGc3irUkHi_u_aZ0t8wn-akCRu0daRByk7uZaD9gP-EmWz4NrGE0bNDC-_IaG6S1B8"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Nguyen An</h3>
+<p class="font-body-sm text-body-sm text-primary">Premium Member</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 p-4 flex-1">
+<a class="flex items-center gap-3 p-3 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 rounded-xl hover:translate-x-1 transition-transform duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-xl">person</span>
+<span class="font-label-md text-label-md">My Account</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 rounded-xl hover:translate-x-1 transition-transform duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+<span class="font-label-md text-label-md">Appointments</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 rounded-xl hover:translate-x-1 transition-transform duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-xl">medical_services</span>
+<span class="font-label-md text-label-md">Medical Records</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 rounded-xl hover:translate-x-1 transition-transform duration-200 cursor-pointer" href="#">
+<span class="material-symbols-outlined text-xl">shopping_bag</span>
+<span class="font-label-md text-label-md">Orders</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 rounded-xl hover:translate-x-1 transition-transform duration-200 cursor-pointer mt-auto" href="#">
+<span class="material-symbols-outlined text-xl">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</nav>
+<div class="p-4 border-t border-zinc-200/50">
+<button class="w-full bg-primary-container text-on-primary-container font-label-md text-label-md py-3 rounded-xl flex items-center justify-center gap-2 hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">add</span>
+                    Add New Pet
+                </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-6 md:px-lg pt-lg w-full">
+<header class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs">Hồ sơ thú cưng của bạn</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Quản lý sức khỏe và hành trình phát triển của các bé.</p>
+</header>
+<!-- Bento Grid for Pet Profiles -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md mb-xl">
+<!-- Pet 1: Bé Miu -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col group cursor-pointer border border-transparent hover:border-primary-fixed transition-colors">
+<div class="h-48 overflow-hidden relative">
+<img alt="Bé Miu Cat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautiful British Shorthair cat with plush grey fur and bright orange eyes, sitting elegantly on a soft white cushion. The lighting is bright and soft, creating a warm, inviting, and clean aesthetic typical of modern pet lifestyle photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHnM2QzDCI1lImGAfh0nxRhhMCjsfi1brLqHwJ_njEfBgPwk21ekIeIqGHPqUnf2pniF1mwGBQnR_-8yRU2AFjk3iyMcnDFoSNU7hPjcxuEK6CXfciRGJK1tBxrnvovo9XNZYWyFaj0bOHoFWCPYLoTOgjP6FHLvcttgaVW4QGwK6KVekf1opJLZEe6_ye3LDqeO8bcZvr1b14UJ0FBNDVXu6_JCPc4-uDPXWYhUvZNS-5b_7927x3y1wh1Dw-XLl0qlgaP3UHhcA"/>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                            Khỏe mạnh
+                        </div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Bé Miu</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mèo • British Shorthair • 2 tuổi</p>
+</div>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-auto pt-sm flex gap-2">
+<a class="flex-1 bg-surface-container text-on-surface font-label-sm text-label-sm py-2 px-3 rounded-lg text-center hover:bg-surface-container-high transition-colors" href="#">
+                                Lịch tiêm phòng
+                            </a>
+<a class="flex-1 bg-surface-container text-on-surface font-label-sm text-label-sm py-2 px-3 rounded-lg text-center hover:bg-surface-container-high transition-colors" href="#">
+                                Nhật ký sức khỏe
+                            </a>
+</div>
+</div>
+</article>
+<!-- Pet 2: Lu Lu -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col group cursor-pointer border border-transparent hover:border-primary-fixed transition-colors">
+<div class="h-48 overflow-hidden relative">
+<img alt="Lu Lu Dog" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An adorable, fluffy apricot Poodle puppy looking playfully into the camera. The dog is outdoors on a sunny day with a softly blurred background of green grass and warm sunlight, conveying high energy and joyful pet ownership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsYecM6jf2FI57tQdgf4hShpQ_MCH__rQCTO80spGCjaYVRCk9Zy33ZN9mmkGyYN86r3rkGJ7vQOUdWxpulU_bkz3z1B205KO2ITrvH7tpWvle5lbtz3mVtZQSrKS37m5MrY3mv6SbK30nD_BXvBfHf8i4xkUWD7czqSttoxm0rIihlVZMZ7gQ62bK8d7f3jPlrZdNZWg1eynN9SOv2eWOLyEQzLs4RvSr8iB1_WILAgO27Jl6dRuCY4oczpnaaTi_hbrcED64Usk"/>
+<div class="absolute top-4 right-4 bg-error-container text-on-error-container px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+<span class="material-symbols-outlined text-[16px]">vaccines</span>
+                            Cần tiêm phòng
+                        </div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Lu Lu</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chó • Poodle • 1 tuổi</p>
+</div>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-auto pt-sm flex gap-2">
+<a class="flex-1 bg-primary text-on-primary font-label-sm text-label-sm py-2 px-3 rounded-lg text-center hover:bg-surface-tint transition-colors" href="#">
+                                Đặt lịch hẹn
+                            </a>
+<a class="flex-1 bg-surface-container text-on-surface font-label-sm text-label-sm py-2 px-3 rounded-lg text-center hover:bg-surface-container-high transition-colors" href="#">
+                                Mua hạt dinh dưỡng
+                            </a>
+</div>
+</div>
+</article>
+<!-- Add New Pet Card -->
+<button class="bg-surface-container-lowest rounded-xl border-2 border-dashed border-outline-variant hover:border-primary hover:bg-surface-container-low transition-all flex flex-col items-center justify-center h-full min-h-[320px] group">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">add</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Thêm hồ sơ mới</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center px-4">Tạo hồ sơ để theo dõi sức khỏe cho thú cưng khác của bạn.</p>
+</button>
+</div>
+<!-- Tailored Recommendations Section -->
+<section>
+<div class="flex items-center gap-3 mb-md">
+<span class="material-symbols-outlined text-secondary text-2xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Gợi ý cho bé</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Recommendation 1: Health Article for Lu Lu -->
+<div class="bg-surface-container-lowest rounded-xl p-sm ambient-shadow flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+<img alt="Dog Vaccine" class="w-24 h-24 rounded-lg object-cover" data-alt="A clean, modern veterinarian clinic setting showing a caring vet gently holding a small dog. The lighting is bright and reassuring, using a palette of soft teals and whites to convey trust, hygiene, and professional care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCgdBGigSzOg3VPvpDTvy5NI1j-ePG28reiAB1ydkgx5RJ6rPk9z1hycpoHWd8dREk_q3VKYWmP0WHmv89uAMwWVeGBZZc6uU4XLSmWBPGhXttE83Jj-B4dAjKc32tMTYUz_qif5Q3XonymSoQI9D19zr7JiQ_cNomGjmCY2b08_HSn7WZtaqBbzBlpRLJDGKIK3PJG2eL76F1buBD1zQdebiH__IItDOwg1Kr8yORUwrj0zuEZN20dBvLRTb0F5FWsnWvlnx8iD4"/>
+<div class="flex-1">
+<span class="inline-block bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full mb-2">Cho Lu Lu</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1 line-clamp-2">Lịch tiêm phòng quan trọng cho chó Poodle 1 tuổi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3 line-clamp-2">Đảm bảo Lu Lu luôn khỏe mạnh với lịch tiêm phòng mũi nhắc lại định kỳ hàng năm.</p>
+<a class="font-label-md text-label-md text-primary hover:text-surface-tint flex items-center gap-1" href="#">
+                                Đọc bài viết <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Recommendation 2: Product for Bé Miu -->
+<div class="bg-surface-container-lowest rounded-xl p-sm ambient-shadow flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+<img alt="Cat Food" class="w-24 h-24 rounded-lg object-cover" data-alt="A premium bag of cat food placed elegantly next to a clean ceramic feeding bowl. The scene is styled on a light wooden floor with soft morning light filtering in, emphasizing high-quality nutrition and a modern pet lifestyle aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUUnrAvsNpvjT8kfT5y4bK86eQabG_ooz2iIvFWcmsfL9d60sNCJRWtMfsq147x7Dz2MNJ440PZSWpgUM2qNgQ6ZpiUjgHHlT9igB8D3xAqI6jBlkzntvuK5e2C9TiFtPBCynXZuvUeIwcNpkwibQ1cYtcFKNawCHZVVYexblhJ4JXkWEff4GcFGrYCIOjcXdzNRLL5d4MJSP3VRdV3UwYEsCwBGepDMzTX1HG5tknnqfevnIvvTzpsRS_XESzIIzoHwi5TW_dpO8"/>
+<div class="flex-1">
+<span class="inline-block bg-primary-container text-on-primary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full mb-2">Cho Bé Miu</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1 line-clamp-2">Hạt dinh dưỡng Royal Canin British Shorthair</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3 line-clamp-2">Công thức đặc biệt hỗ trợ xương khớp và duy trì khối lượng cơ bắp cho mèo Anh lông ngắn.</p>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">540.000đ</span>
+<button class="bg-secondary text-on-secondary font-label-sm text-label-sm px-3 py-1.5 rounded-full hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">
+                                    Thêm vào giỏ
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-zinc-950 w-full border-t border-zinc-100 dark:border-zinc-800 mt-auto">
+<div class="max-w-[1280px] mx-auto py-12 px-6 flex justify-between items-center">
+<div class="text-orange-600 font-bold font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest">
+                PetVibe VN
+            </div>
+<div class="flex gap-6">
+<a class="text-zinc-400 dark:text-zinc-500 hover:text-orange-600 transition-colors font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest" href="#">About Us</a>
+<a class="text-zinc-400 dark:text-zinc-500 hover:text-orange-600 transition-colors font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest" href="#">Careers</a>
+<a class="text-zinc-400 dark:text-zinc-500 hover:text-orange-600 transition-colors font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-zinc-400 dark:text-zinc-500 hover:text-orange-600 transition-colors font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest" href="#">Contact Support</a>
+</div>
+<div class="text-zinc-400 dark:text-zinc-500 font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-widest">
+                © 2024 PetVibe VN. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

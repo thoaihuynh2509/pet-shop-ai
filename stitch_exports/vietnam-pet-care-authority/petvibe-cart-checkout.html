@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetVibe VN - Thanh toán an toàn</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eaedff",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#dae2fd",
+                    "on-primary-fixed-variant": "#763300",
+                    "surface-variant": "#dae2fd",
+                    "outline": "#8a7266",
+                    "tertiary": "#494bd6",
+                    "secondary-fixed-dim": "#00dbe9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "on-secondary-fixed": "#002022",
+                    "outline-variant": "#ddc1b3",
+                    "primary-fixed": "#ffdbc9",
+                    "surface-dim": "#d2d9f4",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "surface-container-low": "#f2f3ff",
+                    "on-tertiary-container": "#2420b6",
+                    "tertiary-fixed": "#e1e0ff",
+                    "surface-tint": "#9a4600",
+                    "primary": "#9a4600",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#00eefc",
+                    "inverse-primary": "#ffb68d",
+                    "on-primary-container": "#682d00",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "surface": "#faf8ff",
+                    "primary-fixed-dim": "#ffb68d",
+                    "on-surface": "#131b2e",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f54",
+                    "tertiary-container": "#9da0ff",
+                    "on-tertiary-fixed": "#07006c",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e2e7ff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#321200",
+                    "inverse-on-surface": "#eef0ff",
+                    "secondary": "#006970",
+                    "on-surface-variant": "#564338",
+                    "on-secondary-container": "#00686f",
+                    "on-background": "#131b2e",
+                    "inverse-surface": "#283044",
+                    "background": "#faf8ff",
+                    "primary-container": "#ff8a3d",
+                    "secondary-fixed": "#7df4ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-xs": "4px",
+                    "container-max": "1280px",
+                    "margin-desktop": "48px",
+                    "stack-lg": "48px",
+                    "unit": "8px",
+                    "stack-md": "24px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-sm": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-xl": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-xl": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-fixed-dim selection:text-on-secondary-fixed">
+<!-- Minimal Checkout Header -->
+<header class="w-full bg-surface-container-lowest/80 backdrop-blur-md border-b border-surface-container border-opacity-50 sticky top-0 z-50">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-sm flex justify-between items-center">
+<div class="flex items-center gap-unit">
+<span class="font-headline-md text-headline-md text-primary tracking-tight">PetVibe VN</span>
+</div>
+<div class="flex items-center gap-stack-xs text-secondary bg-secondary-fixed/20 px-3 py-1.5 rounded-full border border-secondary-fixed/30">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-secondary-fixed">Kết nối an toàn</span>
+</div>
+</div>
+</header>
+<!-- Main Checkout Canvas -->
+<main class="flex-grow max-w-container-max mx-auto w-full px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col lg:flex-row gap-gutter">
+<!-- Left Column: Forms & Input -->
+<div class="w-full lg:w-7/12 flex flex-col gap-stack-lg">
+<!-- Header Section -->
+<div class="flex flex-col gap-stack-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-background">Thanh toán</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Hoàn tất giao dịch của bạn một cách an toàn và nhanh chóng.</p>
+</div>
+<!-- Delivery Information Module -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md border border-surface-container shadow-[0_4px_24px_rgba(0,0,0,0.02)] flex flex-col gap-stack-md relative overflow-hidden">
+<div class="flex items-center justify-between border-b border-surface-container-high pb-stack-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-unit">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+                        Thông tin giao hàng
+                    </h2>
+</div>
+<form class="flex flex-col gap-stack-sm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-sm">
+<div class="flex flex-col gap-stack-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Họ và tên</label>
+<input class="w-full bg-surface-bright border border-surface-container-highest rounded-lg p-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors shadow-inner" placeholder="Nhập họ và tên" type="text" value="Nguyễn Văn A"/>
+</div>
+<div class="flex flex-col gap-stack-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Số điện thoại</label>
+<input class="w-full bg-surface-bright border border-surface-container-highest rounded-lg p-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors shadow-inner" placeholder="Nhập số điện thoại" type="tel" value="0901234567"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-sm">
+<div class="flex flex-col gap-stack-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Tỉnh/Thành phố</label>
+<select class="w-full bg-surface-bright border border-surface-container-highest rounded-lg p-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors shadow-inner appearance-none">
+<option>Hồ Chí Minh</option>
+<option>Hà Nội</option>
+<option>Đà Nẵng</option>
+</select>
+</div>
+<div class="flex flex-col gap-stack-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Quận/Huyện</label>
+<select class="w-full bg-surface-bright border border-surface-container-highest rounded-lg p-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors shadow-inner appearance-none">
+<option>Quận 1</option>
+<option>Quận 3</option>
+<option>Quận Bình Thạnh</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-stack-xs relative">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Địa chỉ cụ thể (Số nhà, Tên đường, Phường/Xã)</label>
+<div class="relative">
+<input class="w-full bg-surface-bright border border-surface-container-highest rounded-lg p-3 pl-10 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary transition-all placeholder:text-on-surface-variant/50" placeholder="Nhập địa chỉ cụ thể..." type="text" value="123 Lê Lợi, Phường Bến Nghé"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 transform -translate-y-1/2 text-on-surface-variant/50">location_on</span>
+</div>
+</div>
+</form>
+</section>
+<!-- Payment Method Module -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md border border-surface-container shadow-[0_4px_24px_rgba(0,0,0,0.02)] flex flex-col gap-stack-md relative">
+<div class="flex items-center justify-between border-b border-surface-container-high pb-stack-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-unit">
+<span class="material-symbols-outlined text-primary">payments</span>
+                        Phương thức thanh toán
+                    </h2>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+                        Bảo mật 100%
+                    </span>
+</div>
+<!-- Payment Options -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-sm">
+<label class="flex border-2 border-primary-container bg-primary-fixed/10 rounded-lg p-4 items-center gap-3 cursor-pointer transition-colors">
+<input checked="" class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-primary text-[24px]">local_shipping</span>
+<span class="font-label-md text-label-md text-on-surface">Thanh toán khi nhận hàng (COD)</span>
+</label>
+<label class="flex border border-surface-container-highest bg-surface-container-low hover:bg-surface-container rounded-lg p-4 items-center gap-3 cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">account_balance_wallet</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Ví MoMo / ZaloPay</span>
+</label>
+<label class="flex border border-surface-container-highest bg-surface-container-low hover:bg-surface-container rounded-lg p-4 items-center gap-3 cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">account_balance</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Chuyển khoản ngân hàng</span>
+</label>
+<label class="flex border border-surface-container-highest bg-surface-container-low hover:bg-surface-container rounded-lg p-4 items-center gap-3 cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">credit_card</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Thẻ tín dụng / Ghi nợ</span>
+</label>
+</div>
+<!-- Trust Badges -->
+<div class="mt-stack-sm pt-stack-sm border-t border-surface-container-high flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+                        Bảo vệ người tiêu dùng
+                    </div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">enhanced_encryption</span>
+                        Mã hóa an toàn
+                    </div>
+</div>
+</section>
+</div>
+<!-- Right Column: Summary Card -->
+<div class="w-full lg:w-5/12">
+<div class="sticky top-[100px] bg-white dark:bg-surface-container-lowest border border-surface-container shadow-[0_8px_40px_rgba(0,105,112,0.05)] rounded-xl p-stack-md flex flex-col gap-stack-md">
+<h3 class="font-headline-md text-headline-md text-on-surface border-b border-surface-variant/50 pb-unit">Tóm tắt đơn hàng</h3>
+<!-- Cart Items -->
+<div class="flex flex-col gap-stack-sm">
+<!-- Item 1 -->
+<div class="flex gap-unit items-start">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container shrink-0 border border-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="A sleek, futuristic pet collar resting on a clean, off-white surface. The collar features a minimalist design with a subtle, glowing cyan indicator light, suggesting advanced AI tracking capabilities. The scene is brightly lit with soft, diffused studio lighting, emphasizing the premium 'Warm Tech' aesthetic and glassmorphic elements in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKSWwHfB9mGDwYx0NEvncBF8ZmrE4FOxPniF7nykymRoDxlOxpDvLHiizYDQS_z7DRLHmqCx-msl-duN-3cdZ-vWPCagzaKrArRwYSK-uw2IFAN1hsW_i3ts6bemIKgggb1GdDKVMZ3a_gqkDxwVc-zl3riZPjCQxxODWyIsaKKkrwA9adLXQFJFhgbeGCuuyLOl0T0q71OwAx1mnFlRXDN3ocxXFGLF650TuCPdU2EZrTQ2CnT_SNbHG-ubtOvGw6LKLHeJrYPhE"/>
+</div>
+<div class="flex-grow flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vòng cổ sức khỏe thông minh</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Size: M | Trắng sứ</span>
+</div>
+<div class="font-label-md text-label-md text-on-surface">3.200.000đ</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-unit items-start">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container shrink-0 border border-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="A premium, minimalist package of pet nutrition tailored by AI, set against a pristine, light-mode background. The packaging uses a sophisticated palette of deep whites and vibrant orange accents, communicating clinical precision and biological warmth. Soft shadows and a clean, high-tech environment surround the product, reinforcing a sense of predictive wellness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOTaJAY9S1U8lWwP2uWA5cVvKX5sNb2C1bwcnvzCTv1dvF8F0XkRsFRnBsPWLzfp-Dh0FZwfFIPwWeTCplsmHqmz2Nr9xtqNZf3jucQYTNb1bnKzCL2v6QYCuWkzqP_UGOv-G2kj4BpjR1XqUEeupjX6v6Acv_5VNYWhhcEFViZdeuY184Ua6JycDw1QvlZaSDKwluv_mywnZvUP3JStgWarIqhIHIvKDglgmuhoUvNLnrTTRFfhbgEA5Bgd3ABgW5UNBQQaLutwE"/>
+</div>
+<div class="flex-grow flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Thức ăn dinh dưỡng AI</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Cho 30 ngày | Hỗ trợ xương khớp</span>
+</div>
+<div class="font-label-md text-label-md text-on-surface">2.100.000đ</div>
+</div>
+</div>
+<!-- AI Suggestion Pop-out -->
+<div class="p-3 bg-surface-container-low border border-tertiary-fixed rounded-lg flex items-start gap-3 shadow-sm">
+<span class="material-symbols-outlined text-tertiary mt-0.5">psychology</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Bác sĩ Paws gợi ý thêm</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Thêm 1 đồ chơi tương tác để nhận ưu đãi miễn phí vận chuyển.</span>
+<button class="mt-1 text-left font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors w-fit" type="button">Xem gợi ý</button>
+</div>
+</div>
+<!-- Totals -->
+<div class="border-t border-surface-variant/50 pt-stack-sm flex flex-col gap-unit">
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Tạm tính</span>
+<span>5.300.000đ</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Phí vận chuyển</span>
+<span class="text-secondary font-label-md text-label-md">35.000đ</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant text-primary">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">auto_awesome</span> Ưu đãi AI dành riêng cho bạn</span>
+<span>- 35.000đ</span>
+</div>
+<div class="flex justify-between items-center mt-stack-xs border-t border-surface-variant/50 pt-stack-xs">
+<span class="font-headline-md text-headline-md text-on-surface">Tổng cộng</span>
+<span class="font-headline-xl text-headline-xl text-primary">5.300.000đ</span>
+</div>
+</div>
+<!-- Checkout Action -->
+<button class="mt-stack-xs w-full bg-primary hover:bg-primary-container text-on-primary rounded-xl py-4 flex justify-center items-center gap-unit shadow-md transition-all active:scale-[0.98]">
+<span class="font-label-md text-label-md tracking-wide uppercase">Đặt hàng ngay</span>
+</button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-2 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                    Dữ liệu của bạn được bảo mật tuyệt đối.
+                </p>
+</div>
+</div>
+</main>
+<!-- Minimal Footer -->
+<footer class="w-full py-stack-md text-center border-t border-surface-container mt-auto bg-surface-bright">
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+            © 2024 PetVibe VN. Nền tảng Chăm sóc Thú cưng Thông minh.
+        </p>
+</footer>
+</body></html>

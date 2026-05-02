@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Homepage - PetVibe VN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#ffb68d",
+                      "surface-dim": "#d3daea",
+                      "tertiary": "#645d58",
+                      "on-secondary-fixed-variant": "#00504f",
+                      "primary-container": "#ff8a3d",
+                      "on-surface": "#151c27",
+                      "on-tertiary": "#ffffff",
+                      "inverse-on-surface": "#ebf1ff",
+                      "tertiary-fixed": "#ebe1da",
+                      "on-tertiary-fixed": "#1f1b17",
+                      "primary": "#9a4600",
+                      "surface-container-highest": "#dce2f3",
+                      "on-tertiary-container": "#433d38",
+                      "on-surface-variant": "#564338",
+                      "secondary-fixed-dim": "#77d6d4",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#dce2f3",
+                      "on-secondary-container": "#006e6d",
+                      "outline": "#8a7266",
+                      "surface-container-low": "#f0f3ff",
+                      "surface-container-high": "#e2e8f8",
+                      "surface-container": "#e7eefe",
+                      "secondary": "#006a68",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed-variant": "#763300",
+                      "on-primary-fixed": "#321200",
+                      "surface-bright": "#f9f9ff",
+                      "secondary-fixed": "#94f2f0",
+                      "primary-fixed-dim": "#ffb68d",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#4c4641",
+                      "on-background": "#151c27",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#00201f",
+                      "secondary-container": "#91f0ed",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#cec5be",
+                      "primary-fixed": "#ffdbc9",
+                      "on-primary-container": "#682d00",
+                      "surface": "#f9f9ff",
+                      "inverse-surface": "#2a313d",
+                      "tertiary-container": "#b1a8a2",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#ddc1b3",
+                      "background": "#f9f9ff",
+                      "surface-tint": "#9a4600"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "gutter": "24px",
+                      "xs": "8px",
+                      "margin": "20px",
+                      "lg": "40px",
+                      "sm": "16px",
+                      "xl": "64px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-sm": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "headline-sm": ["Plus Jakarta Sans"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 20px rgba(154, 70, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 shadow-sm shadow-orange-500/5">
+<div class="flex justify-between items-center h-20 max-w-[1280px] mx-auto px-5 lg:px-10">
+<div class="text-2xl font-black text-orange-500 tracking-tighter italic">
+                PetVibe VN
+            </div>
+<div class="hidden md:flex gap-8 items-center font-plus-jakarta-sans text-sm font-medium tracking-tight">
+<a class="text-orange-500 font-bold border-b-2 border-orange-500 pb-1" href="#">Home</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-400" href="#">Guides</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-400" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-400" href="#">Reviews</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-400" href="#">Shop</a>
+</div>
+<div class="flex items-center gap-4 text-orange-500 dark:text-orange-400">
+<button class="hover:bg-orange-50 dark:hover:bg-orange-950/30 transition-colors duration-200 p-2 rounded-full hidden md:block">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:bg-orange-50 dark:hover:bg-orange-950/30 transition-colors duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="hover:bg-orange-50 dark:hover:bg-orange-950/30 transition-colors duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<button class="flex items-center gap-2 bg-orange-50 px-4 py-2 rounded-full hover:bg-orange-100 transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-semibold text-sm">Cart</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 mt-20 pt-lg pb-xl px-margin md:px-lg w-full mx-auto">
+<!-- Hero Section -->
+<section class="mb-xl relative rounded-3xl overflow-hidden max-w-[1280px] mx-auto bg-surface-container-low min-h-[500px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Happy dog and cat" class="w-full h-full object-cover opacity-80" data-alt="A beautiful golden retriever and a fluffy ginger cat sitting playfully together on a sunny living room rug. Warm natural light fills the space, creating a cozy and loving atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4_xLNQQO4VcawoEtyQ394F_HbajEk0defBijmsBzZdvsmuQlTyvQEcI6_qtDtPiDco0wf9ib117S2UmrWFek8NQ7W_EL36m96MXpNUZgduCOJrB-CN14k1wdbSIJKPt3F5HBRjQXm35PUlHIEZHOjF690mjROAJtf-Vels1RenyJ-12fkXAHV_N3Ove-UexaM2YEIC5g9qG35B_7AFVVzcg49Cw1D2zAMFGvzpBGvwIi3_JhxFNSL1s96_0sJ0DdTo4yYhzbsmTw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 p-10 md:p-20 max-w-2xl">
+<h1 class="font-display-lg text-on-surface mb-6 leading-tight">Chăm sóc bé yêu bằng cả trái tim</h1>
+<p class="font-body-lg text-on-surface-variant mb-8 text-lg">Khám phá hàng ngàn sản phẩm chất lượng, bài viết chuyên sâu và cộng đồng yêu thú cưng lớn nhất Việt Nam.</p>
+<div class="relative max-w-md">
+<input class="w-full pl-12 pr-4 py-4 rounded-full border-2 border-primary/20 focus:border-primary focus:ring-0 bg-surface text-on-surface placeholder:text-on-surface-variant shadow-lg" placeholder="Tìm kiếm sản phẩm, bài viết..." type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary" data-icon="search">search</span>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:opacity-90 transition-opacity">Tìm ngay</button>
+</div>
+</div>
+</section>
+<!-- Section: Cửa hàng theo danh mục -->
+<section class="mb-xl max-w-[1280px] mx-auto">
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="storefront">storefront</span>
+<h2 class="font-headline-lg text-on-surface">Cửa hàng theo danh mục</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-md">
+<!-- Category Card 1 -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col items-center p-sm hover:-translate-y-1 transition-transform duration-300" href="#">
+<div class="w-full aspect-square rounded-lg mb-sm overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary opacity-80 group-hover:scale-110 transition-transform" data-icon="pets">pets</span>
+</div>
+<h3 class="font-headline-sm text-center text-on-surface">Đồ cho Chó</h3>
+</a>
+<!-- Category Card 2 -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col items-center p-sm hover:-translate-y-1 transition-transform duration-300" href="#">
+<div class="w-full aspect-square rounded-lg mb-sm overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary opacity-80 group-hover:scale-110 transition-transform" data-icon="cruelty_free">cruelty_free</span>
+</div>
+<h3 class="font-headline-sm text-center text-on-surface">Đồ cho Mèo</h3>
+</a>
+<!-- Category Card 3 -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col items-center p-sm hover:-translate-y-1 transition-transform duration-300" href="#">
+<div class="w-full aspect-square rounded-lg mb-sm overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary opacity-80 group-hover:scale-110 transition-transform" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline-sm text-center text-on-surface">Thức ăn</h3>
+</a>
+<!-- Category Card 4 -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col items-center p-sm hover:-translate-y-1 transition-transform duration-300" href="#">
+<div class="w-full aspect-square rounded-lg mb-sm overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary opacity-80 group-hover:scale-110 transition-transform" data-icon="medical_services">medical_services</span>
+</div>
+<h3 class="font-headline-sm text-center text-on-surface">Sức khỏe</h3>
+</a>
+<!-- Category Card 5 -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col items-center p-sm hover:-translate-y-1 transition-transform duration-300" href="#">
+<div class="w-full aspect-square rounded-lg mb-sm overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary opacity-80 group-hover:scale-110 transition-transform" data-icon="toys">toys</span>
+</div>
+<h3 class="font-headline-sm text-center text-on-surface">Phụ kiện</h3>
+</a>
+</div>
+</section>
+<!-- Section: Sản phẩm nổi bật -->
+<section class="mb-xl max-w-[1280px] mx-auto">
+<div class="flex items-center justify-between mb-lg">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="star">star</span>
+<h2 class="font-headline-lg text-on-surface">Sản phẩm nổi bật</h2>
+</div>
+<a class="text-primary font-label-md flex items-center gap-1 hover:text-primary-container" href="#">Xem tất cả <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-md">
+<!-- Product 1 -->
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow p-sm group flex flex-col">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 overflow-hidden relative">
+<img alt="Premium Dog Food" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A bag of premium dry dog food on a clean white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX3rV530tJt7GpY68_T5eYV-VrQNae0KLDm9v_Ah--XNs2iKfvBkyPwA2PgpKv6SuHpqaqOjlvbpS-TY-NPaZVrapxULQYVFNv1UCDqBsenyz0khu_XHVYNx99_FO9IuvxdxVu1mtg7ubPrmuZfgmQgs300mxwMweM4sU5UANtohudTrw-yaSTptfA_QJPh4DVYr7zYYMpXH30WECu-9HKHRDHQCXM5RZe9O8PKdE1iKHLutvYUjQ5r4rIA4-yzkkCzcdFGx2XrGM"/>
+<button class="absolute top-2 right-2 bg-white/80 p-2 rounded-full hover:bg-white text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-1 line-clamp-1">Hạt Dinh Dưỡng Royal Canin</h3>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-xs" data-icon="star" data-weight="fill">star</span>
+<span class="text-xs font-medium text-on-surface-variant">4.9 (120)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-primary">850.000đ</span>
+<button class="bg-primary/10 text-primary p-2 rounded-full hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow p-sm group flex flex-col">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 overflow-hidden relative">
+<img alt="Cat Tree" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A modern wooden cat tree with plush scratching posts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNd72_zgXdosIe1L40uCaI_V_GesFxVM4L_g2Y7hk6pRxK7yCjzf8v5HjKuE3R-DB-gnCSfNUHEnjQZ0xqaEVq8hJi-JK5no30lAKaTkGzLEO6kk1_KjqyVt5M-MqcTW1FmuKBtICxHrMFu0VpOkjYsGyObsWqYun0SbFHi66EotLwJfSbBjli0jNusT76rG8iL240MJnVvVx9ys7m0iw3OvCyn_ATO7oMkCOuFv8j2zQXE8_T9iMqFxAhPJ4BT9_pl0y1v9PtqdU"/>
+<div class="absolute top-2 left-2 bg-error text-white text-xs px-2 py-1 rounded font-bold">-15%</div>
+<button class="absolute top-2 right-2 bg-white/80 p-2 rounded-full hover:bg-white text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-1 line-clamp-1">Nhà Cây Cho Mèo (Gỗ Sồi)</h3>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-xs" data-icon="star" data-weight="fill">star</span>
+<span class="text-xs font-medium text-on-surface-variant">4.8 (85)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-primary">1.250.000đ</span>
+<button class="bg-primary/10 text-primary p-2 rounded-full hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow p-sm group flex flex-col">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 overflow-hidden relative">
+<img alt="Pet Shampoo" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Organic pet shampoo bottle next to a towel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASNpnlnHQiH89PBAXxMI2d4IKbTPm_Y7LytAxyYJxZmaB0DrYWQrfKTiy_lykng-dEb0nafoFA8ovFZeZZEawSsfJ97W59v70QlU4JnrYX8mJthiqu0EdKGEvP9CxV5zDv_UowQoKyMYY2rn3-BBbmojExXQyN7E34qa02JJCrfh3wlQLlvj6RGqQu48EQOZ_wjqMZ2jPShvzfF4RsRji5JAWSG2GXey3M39lfVm-M5l1FDdaqBAJMNkmdsD9CDhuTOG9_oKDiGmw"/>
+<button class="absolute top-2 right-2 bg-white/80 p-2 rounded-full hover:bg-white text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-1 line-clamp-1">Sữa Tắm Hữu Cơ Lô Hội</h3>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-xs" data-icon="star" data-weight="fill">star</span>
+<span class="text-xs font-medium text-on-surface-variant">5.0 (200)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-primary">320.000đ</span>
+<button class="bg-primary/10 text-primary p-2 rounded-full hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow p-sm group flex flex-col">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 overflow-hidden relative">
+<img alt="Dog Leash" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A durable, brightly colored dog leash and harness set." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWAkVcF4dwmvNmM-4wDbRJscRz9YMOp06UueFfPI6-7reM-XiovP2FTSWBgf6lgOYsbWGo4f08Elv3AcGeOevk0E60Yyq47EBZrIE_EAPUx9Jt1fJjzIDohZr_lha4h64ZpXp_J68L3KrBUM_bl34PdZB4LBdbzGSoDhYkcPcq000dx62euiqSAY2AoEywrcWlMcpuHyKEjWvLGwJD75YPWt17iKA9PnuclSZw_Y34ECTtaInlKSxvLUQYn0ILyNgnR8wcWNPKDNw"/>
+<button class="absolute top-2 right-2 bg-white/80 p-2 rounded-full hover:bg-white text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-1 line-clamp-1">Dây Dắt Chống Sốc Phản Quang</h3>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-xs" data-icon="star" data-weight="fill">star</span>
+<span class="text-xs font-medium text-on-surface-variant">4.7 (45)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-primary">180.000đ</span>
+<button class="bg-primary/10 text-primary p-2 rounded-full hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Chuyên mục kiến thức (Bento Grid Style) -->
+<section class="mb-xl max-w-[1280px] mx-auto">
+<div class="flex items-center justify-between mb-lg">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="local_library">local_library</span>
+<h2 class="font-headline-lg text-on-surface">Chuyên mục kiến thức</h2>
+</div>
+<a class="text-primary font-label-md flex items-center gap-1 hover:text-primary-container" href="#">Xem tất cả <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Large Feature Card -->
+<a class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-xl ambient-shadow bg-surface-container-lowest aspect-video md:aspect-auto min-h-[300px]" href="#">
+<img alt="Dogs playing" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Two playful dogs running happily in a sunlit, grassy park. The scene is bright and energetic, capturing the joy and vitality of pet ownership. The lighting is warm, natural afternoon sunlight, creating a high-energy yet comforting mood suitable for a modern, lifestyle-focused UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0CXji_ANte6IV13TcYC1UAdZ5fQyqL1-L952tD5fJqxNUYxTJ6lRdKt0Eg4WvvSC7oEEqREC4H96BSRubIe9YcaqmUNhoN50ET9ktgbLM5i9Y3qPggEIU5MtWjTOPO_wLb5B-FtlZzg2VUdQCeE2scY1q4_g-h9QcbrlCmncFv8lRib-RzZixxwOZLlyubHedi--vhgO_LUofWJ0tFt5ND38Twli3ve8Wp6rGF5KdvjtZSLzbugUFEQSJZGmVLK94YT5IUE3SMEw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-lg">
+<div class="bg-primary-container text-on-primary-container font-label-sm px-3 py-1 rounded-full w-max mb-xs">Mới nhất</div>
+<h3 class="font-headline-lg text-white mb-2 group-hover:text-inverse-primary transition-colors">Hướng dẫn Huấn luyện Cơ bản</h3>
+<p class="font-body-md text-gray-200 line-clamp-2 max-w-lg">Những bước đầu tiên để xây dựng thói quen tốt cho cún cưng của bạn tại nhà.</p>
+</div>
+</a>
+<!-- Standard Cards -->
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow p-md hover:bg-surface-container-low transition-colors flex flex-col justify-center min-h-[150px]" href="#">
+<div class="flex items-center gap-sm mb-sm">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="set_meal">set_meal</span>
+</div>
+<h3 class="font-headline-sm text-on-surface">Dinh dưỡng</h3>
+</div>
+<p class="font-body-sm text-on-surface-variant line-clamp-2">Chế độ ăn phù hợp cho từng độ tuổi và thể trạng.</p>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl ambient-shadow p-md hover:bg-surface-container-low transition-colors flex flex-col justify-center min-h-[150px]" href="#">
+<div class="flex items-center gap-sm mb-sm">
+<div class="bg-error-container text-on-error-container p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="healing">healing</span>
+</div>
+<h3 class="font-headline-sm text-on-surface">Cẩm nang Y tế</h3>
+</div>
+<p class="font-body-sm text-on-surface-variant line-clamp-2">Nhận biết bệnh lý và cách sơ cứu cơ bản.</p>
+</a>
+<a class="md:col-span-3 group bg-surface-container-lowest rounded-xl ambient-shadow p-md hover:bg-surface-container-low transition-colors flex items-center justify-between" href="#">
+<div class="flex items-center gap-md">
+<div class="bg-tertiary-container text-on-tertiary-container p-3 rounded-lg hidden sm:block">
+<span class="material-symbols-outlined text-2xl" data-icon="category">category</span>
+</div>
+<div>
+<h3 class="font-headline-md text-on-surface mb-1">Từ điển Giống loài</h3>
+<p class="font-body-sm text-on-surface-variant">Tìm hiểu đặc điểm của hơn 100 giống chó mèo phổ biến.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Section: Góc đánh giá -->
+<section class="mb-xl max-w-[1280px] mx-auto">
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="reviews">reviews</span>
+<h2 class="font-headline-lg text-on-surface">Góc đánh giá</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col">
+<div class="h-40 bg-surface-container-high relative">
+<img alt="Dog food bowl" class="w-full h-full object-cover" data-alt="A clean, stylish ceramic pet bowl filled with high-quality dry kibble, placed on a modern, light wood floor. Soft, warm natural light highlights the texture of the food. The aesthetic is premium, minimalist, and trustworthy, perfectly aligning with a high-end pet care brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Dl532B_h2ZXQ084bpGf3hzKXIwUrN6p1nREdKI27pHHYHVgMMH91vCVzoh17TzdlWsFKV6JFYPeOwHrDGUbmSYI8xGL8MR3H6Le_TPRKjXOBrPpfOVRC14lAqkeaQUWk-l6xM3Gn04vi6eQSAcGE_TpkMdMzOgSzJcc2a1D0YWQ2tTH0R2M5WQ8YyXFrysyajffS8cwh2dcr6phAbx9DiEquycPXVciPYyfkECqGHQbaNng0XswUdWrE5qloiOncsVAIGQgvrHA"/>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm text-outline" data-icon="star_half" data-weight="fill">star_half</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-xs">Review Thức ăn Hạt</h3>
+<p class="font-body-sm text-on-surface-variant mb-md flex-1">So sánh các dòng hạt cho cún cưng nhạy cảm đường ruột.</p>
+<a class="font-label-md text-primary hover:text-primary-container flex items-center gap-1 w-max" href="#">
+                            Đọc chi tiết <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col">
+<div class="h-40 bg-surface-container-high relative">
+<img alt="Cat toys" class="w-full h-full object-cover" data-alt="An assortment of colorful, premium cat toys scattered playfully on a soft, light-colored rug. The scene is brightly lit with a cheerful, vibrant mood, capturing the fun and energetic aspect of pet ownership. The style is clean and modern, avoiding visual clutter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCynJLzHesyuQsfgxQamHNHe3B0YQL-wkhayCFsyTxelnf8H-jZXyTpGhMOkmcTqBUApCjPvJwKkkCu_GYSfedgkLikhahRJlA8UcJ00WaJzcELrcRu-MS1b0tHsma09fgRzj6ph1tTam1arB3fTjeQQU6kxXo6Uyhu-rgk1TK8Y6mzv8Wo2Agq33hT0bGB0masBgIErXgVUX4CXNLzhYEaKkPblA9fvmnoii4wVYNreZveblNj2DtywwkDZgUz2ZoPTVjv1fUmSD8"/>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-xs">Đồ chơi Tương tác</h3>
+<p class="font-body-sm text-on-surface-variant mb-md flex-1">Top 5 đồ chơi giúp mèo giải trí khi bạn vắng nhà.</p>
+<a class="font-label-md text-primary hover:text-primary-container flex items-center gap-1 w-max" href="#">
+                            Đọc chi tiết <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col">
+<div class="h-40 bg-surface-container-high relative">
+<img alt="Pet shampoo" class="w-full h-full object-cover" data-alt="A sleek bottle of premium pet shampoo standing next to a folded, fluffy white towel on a clean bathroom counter. The lighting is bright, soft, and hygienic, conveying a sense of health and care. The overall aesthetic is minimalist, organic, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi3zntPm5ud-LrJza7Cb9LAi46Q4YcpVhbSgIzV3NEO3MorSqvJ7CSeByE8Fid6l4QapQTXCcphycxKFZQpEK2617Ac_mab5HBWYvWO0kgX0RZllGtMUEtUhCr8SkfTWcTzF6mjdZRETg2-XwH9nUMnpYGaDSANRMh2enax1oTGT3Bzq7jreCEe6PNi9bwBKZNNuKeGRw2BgKUwO5656QTAvdOJqcVgTkX-KShbbiw7intPDk-DjelUVvx1apfRYjO_wGpTquzJb4"/>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm text-outline" data-icon="star_outline">star_outline</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-xs">Sữa tắm Thảo mộc</h3>
+<p class="font-body-sm text-on-surface-variant mb-md flex-1">Đánh giá các loại sữa tắm an toàn cho da nhạy cảm.</p>
+<a class="font-label-md text-primary hover:text-primary-container flex items-center gap-1 w-max" href="#">
+                            Đọc chi tiết <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow overflow-hidden flex flex-col">
+<div class="h-40 bg-surface-container-high relative flex items-center justify-center p-md">
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-secondary mb-2" data-icon="library_books">library_books</span>
+<h4 class="font-headline-sm text-on-surface">Xem tất cả bài viết</h4>
+</div>
+</div>
+<div class="p-md flex-1 flex flex-col justify-center items-center bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-md text-secondary">Khám phá thêm hàng trăm review chân thực từ cộng đồng PetVibe.</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-50 dark:bg-gray-950 w-full mt-20 border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto py-16 px-5 lg:px-10 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+<div class="col-span-2 md:col-span-4 lg:col-span-2 mb-8 lg:mb-0">
+<div class="text-xl font-bold text-orange-500 mb-4">
+                    PetVibe VN
+                </div>
+<p class="font-plus-jakarta-sans text-sm leading-relaxed text-gray-500 dark:text-gray-400 mb-4 max-w-xs">
+                    Nền tảng mua sắm và chia sẻ kiến thức chăm sóc thú cưng hàng đầu Việt Nam.
+                </p>
+<div class="font-plus-jakarta-sans text-sm leading-relaxed text-gray-500 dark:text-gray-400">
+                    © 2024 PetVibe VN. Caring for your pets like family.
+                </div>
+</div>
+<div class="col-span-2 md:col-span-1 lg:col-span-1">
+<h4 class="font-label-md text-on-surface mb-4">Khám phá</h4>
+<ul class="space-y-3 font-plus-jakarta-sans text-sm leading-relaxed text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-orange-500 transition-colors" href="#">Expert Guides</a></li>
+<li><a class="hover:text-orange-500 transition-colors" href="#">Product Reviews</a></li>
+<li><a class="hover:text-orange-500 transition-colors" href="#">Pet Shop</a></li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1 lg:col-span-1">
+<h4 class="font-label-md text-on-surface mb-4">Cộng đồng</h4>
+<ul class="space-y-3 font-plus-jakarta-sans text-sm leading-relaxed text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-orange-500 transition-colors" href="#">Success Stories</a></li>
+<li><a class="hover:text-orange-500 transition-colors" href="#">Về chúng tôi</a></li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-2 lg:col-span-2">
+<h4 class="font-label-md text-on-surface mb-4">Hỗ trợ</h4>
+<ul class="space-y-3 font-plus-jakarta-sans text-sm leading-relaxed text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-orange-500 transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-orange-500 transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetVibe VN - AI Powered Pet Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#eaedff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#d2d9f4",
+                      "primary-fixed": "#ffdbc9",
+                      "surface-container-highest": "#dae2fd",
+                      "on-primary-fixed": "#321200",
+                      "on-primary-container": "#682d00",
+                      "surface-tint": "#9a4600",
+                      "on-surface-variant": "#564338",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e1e0ff",
+                      "tertiary-fixed-dim": "#c0c1ff",
+                      "inverse-surface": "#283044",
+                      "surface-container-low": "#f2f3ff",
+                      "surface": "#faf8ff",
+                      "secondary-fixed": "#7df4ff",
+                      "on-background": "#131b2e",
+                      "background": "#faf8ff",
+                      "secondary": "#006970",
+                      "surface-variant": "#dae2fd",
+                      "secondary-fixed-dim": "#00dbe9",
+                      "on-error-container": "#93000a",
+                      "on-surface": "#131b2e",
+                      "on-secondary-fixed-variant": "#004f54",
+                      "tertiary": "#494bd6",
+                      "secondary-container": "#00eefc",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#9da0ff",
+                      "on-secondary-fixed": "#002022",
+                      "inverse-on-surface": "#eef0ff",
+                      "primary-fixed-dim": "#ffb68d",
+                      "primary": "#9a4600",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#2420b6",
+                      "surface-container-high": "#e2e7ff",
+                      "on-secondary": "#ffffff",
+                      "outline": "#8a7266",
+                      "on-secondary-container": "#00686f",
+                      "inverse-primary": "#ffb68d",
+                      "on-primary-fixed-variant": "#763300",
+                      "on-tertiary-fixed": "#07006c",
+                      "on-tertiary-fixed-variant": "#2f2ebe",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#faf8ff",
+                      "primary-container": "#ff8a3d",
+                      "outline-variant": "#ddc1b3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-lg": "48px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "stack-md": "24px",
+                      "margin-mobile": "20px",
+                      "stack-xs": "4px",
+                      "container-max": "1280px",
+                      "stack-sm": "12px",
+                      "margin-desktop": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-xl": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .ai-glow {
+            box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);
+        }
+        .ai-glow-focus:focus-within {
+            box-shadow: 0 0 0 2px rgba(0, 238, 252, 0.5), 0 4px 24px rgba(0, 240, 255, 0.2);
+            border-color: transparent;
+        }
+        .ai-gradient-text {
+            background: linear-gradient(135deg, #FF8A3D, #00eefc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .ai-action-btn {
+            background: linear-gradient(135deg, #FF8A3D, #00eefc);
+            box-shadow: 0 4px 12px rgba(0, 240, 255, 0.2);
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar JSON Component -->
+<header class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,138,61,0.1)]">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-2 hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors rounded-lg px-2 py-1 cursor-pointer active:scale-95 transition-transform duration-200">
+<span class="text-xl font-black text-orange-600 dark:text-orange-400 tracking-tight font-headline-lg">Pawsitive AI</span>
+</div>
+<!-- Desktop Navigation Links (Hidden on mobile) -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-orange-600 dark:text-orange-400 font-bold font-plus-jakarta text-sm font-medium hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors px-3 py-2 rounded-lg" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta text-sm font-medium hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors px-3 py-2 rounded-lg" href="#">Shop</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta text-sm font-medium hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors px-3 py-2 rounded-lg" href="#">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta text-sm font-medium hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors px-3 py-2 rounded-lg" href="#">Profiles</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta text-sm font-medium hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors px-3 py-2 rounded-lg" href="#">Advice</a>
+</nav>
+<div class="flex items-center gap-stack-sm text-orange-500 dark:text-orange-400">
+<button aria-label="notifications" class="p-2 rounded-full hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button aria-label="smart_toy" class="p-2 rounded-full hover:bg-white/40 dark:hover:bg-slate-800/40 transition-colors active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">smart_toy</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden border border-outline-variant ml-2">
+<img alt="Owner Profile" class="w-full h-full object-cover" data-alt="A closely cropped, professional headshot of a smiling young adult, bathed in warm, soft studio lighting. The background is a clean, neutral tone that fits perfectly into a modern, light-mode user interface. The subject exudes approachability and trust, aligning with a premium, caring brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNF1tQySZCCKsCOmMH-0TE0qVRzzbw1OS20yAeAXiaYuyxlbfTT0hiF8X1-_sIK-WFNUX_Hrhsso754CPjLo_Gv4x6qLVGQWp9RHoFGhxt-ePlaeI1hPoPG4MQgRx5EEV3q41O3egfM32pRpTMv_DgCzHpfLqkq4Ty76kz-dnMTWvMvQe-DwLy1gKMFFbOctbe5tz_SLObTPkBbyoAJhrm_m5fIgXCF6hGdtyeW8TPiqh1wewl86Lxm1EKNUkTtPYXtHu450f-s8k"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-[100px] pb-[120px] max-w-[1280px] mx-auto px-gutter md:px-margin-desktop flex flex-col gap-stack-lg">
+<!-- Hero Section -->
+<section class="relative rounded-2xl overflow-hidden glass-panel ai-glow flex flex-col md:flex-row items-center justify-between min-h-[500px] p-gutter md:p-stack-lg">
+<div class="absolute inset-0 z-0">
+<img alt="Futuristic pet with AI overlay" class="w-full h-full object-cover opacity-80" data-alt="A highly detailed, cinematic shot of an adorable, healthy dog sitting attentively in a bright, modern living space. Subtle, glowing cyan holographic data overlays—like health vitals and biological scans—float gently around the dog, suggesting advanced AI analysis. The lighting is soft, warm, and natural, contrasting beautifully with the sleek, high-tech luminescence of the digital elements. The overall mood is empathetic, safe, and futuristic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCse0C-6s-cjo87eVOmF0stHle2JnHfQR1ooxBoEkF9BRzyD6kv8BZoyczG5DYui78GuxWVy8O1633Ymzo_9gzno_x2Xa0uRxsj6exQNd0PEODssga-jYecm4BFRjQ78vSMO0QpkbaNIAY_4BX8b4lmsh1BsfqWYaxmQ3lSGjaFHNgfJ1xdMelgKMP4Kk5VPWPBtuwVteY9V-3u4G-buXheeeUAIRvgAoqgU-Mqq7omBWt9LNlPI76pclGM4UB00jD6RX8DYYYhKUU"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest/90 via-surface-container-lowest/70 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full md:w-1/2 flex flex-col gap-stack-md">
+<div class="inline-flex items-center gap-2 bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full w-fit border border-secondary-container/30">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span class="font-label-md text-label-md">Predictive Pet Care Engine</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-background">
+                    Understand Your Pet on a <span class="ai-gradient-text">Cellular Level</span>.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                    Seamlessly blend biological intuition with precision AI to anticipate your pet's needs before they arise.
+                </p>
+<div class="relative w-full max-w-lg mt-stack-sm ai-glow-focus rounded-xl transition-all duration-300">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-secondary">search</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4 bg-surface-container-low border border-outline-variant rounded-xl font-body-md text-body-md text-on-surface focus:outline-none placeholder:text-on-surface-variant/60" placeholder="Ask AI anything about your pet..." type="text"/>
+<div class="absolute inset-y-0 right-0 pr-2 flex items-center">
+<button class="ai-action-btn text-on-primary rounded-lg px-4 py-2 font-label-md text-label-md flex items-center gap-1 hover:brightness-110 transition-all">
+<span>Analyze</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Features Bento Grid -->
+<section class="flex flex-col gap-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Intelligent Diagnostics</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">vital_signs</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">Symptom Checker</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time analysis of behavioral and physical changes with predictive health mapping.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-outline-variant/20 flex items-center text-secondary font-label-md text-label-md">
+                        Start Scan <span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">restaurant_menu</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">Personalized Meals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Dynamic nutritional blueprints generated from your pet's metabolic data.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-outline-variant/20 flex items-center text-secondary font-label-md text-label-md">
+                        Generate Plan <span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm hover:ai-glow transition-shadow duration-300 cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">genetics</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">Breed Predictor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Deep visual scanning to identify lineage traits and preemptive care strategies.</p>
+</div>
+<div class="mt-auto pt-stack-sm border-t border-outline-variant/20 flex items-center text-secondary font-label-md text-label-md">
+                        Upload Photo <span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Vet Assistant -->
+<section class="glass-panel rounded-2xl p-0 overflow-hidden flex flex-col md:flex-row ai-glow">
+<div class="md:w-5/12 bg-surface-container-high relative min-h-[300px]">
+<img alt="Dr Paws AI Interface" class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-40" data-alt="A sleek, minimalist digital clinic environment. In the center, a glowing cyan holographic interface displays a sophisticated abstract representation of an AI medical assistant, reminiscent of a friendly digital persona. The space is flooded with pure, soft white light, creating a sterile yet inviting atmosphere. Subtle reflections on glass surfaces enhance the high-tech, premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtnpPSE5y3_eUABIG-ELXeuToKXnuqlfZ2dOcwPghYm7O_8ZaXA9cc-adsHdBBR4oZ4zQZGUeou7oUAElx_6w0NgQTZhA97rgJPK__DKijR2X82nz8-xA_itT76b90dHv4vgmn58ro39GU9qKQL0c1Co1QjMAcE5NbnW3ga9Dx4kN0NwkBsh80cAqzrnCL7KnENtAfCncrE5ZBRitMHWooz7ggM2rHmrXh7v3jpd1lPpfRdcr7448fQnLtu4VSmCxW-qPK5Ca721A"/>
+<div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-surface-container-low via-transparent to-transparent"></div>
+<div class="absolute bottom-stack-md left-stack-md right-stack-md glass-panel p-stack-sm rounded-xl">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container shadow-[0_0_15px_rgba(0,238,252,0.6)]">
+<span class="material-symbols-outlined">smart_toy</span>
+</div>
+<div class="absolute top-0 right-0 w-3 h-3 bg-green-400 border-2 border-white rounded-full"></div>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">Dr. Paws AI</div>
+<div class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> Systems Active
+                            </div>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-7/12 p-gutter md:p-stack-lg flex flex-col justify-center bg-surface-container-lowest">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-stack-sm">24/7 Cognitive Companion</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                    Dr. Paws isn't just a chatbot; it's a context-aware diagnostic engine trained on millions of veterinary datapoints. It continuously monitors your pet's profile to offer proactive advice.
+                </p>
+<div class="space-y-stack-sm mb-stack-md">
+<div class="bg-surface-container rounded-lg p-3 inline-block rounded-br-none text-on-surface font-body-md text-body-md max-w-[85%]">
+                        I noticed Bella's activity level dropped by 15% this week. Given her age, I suggest adding an Omega-3 supplement to her diet. Would you like me to find some options?
+                    </div>
+<div class="bg-primary-container text-on-primary-container rounded-lg p-3 inline-block rounded-bl-none font-body-md text-body-md max-w-[85%] self-end ml-auto block">
+                        Yes, please show me AI-recommended options.
+                    </div>
+</div>
+<button class="bg-primary-container hover:bg-primary-container/90 text-on-primary-container font-label-md text-label-md py-3 px-6 rounded-xl shadow-sm transition-all w-fit flex items-center gap-2">
+                    Start Consultation <span class="material-symbols-outlined">chat</span>
+</button>
+</div>
+</section>
+<!-- Shop Section -->
+<section class="flex flex-col gap-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Apothecary &amp; Provisions</h2>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary/80 flex items-center" href="#">View All <span class="material-symbols-outlined text-[18px] ml-1">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="glass-panel rounded-xl p-stack-sm flex flex-col gap-stack-xs hover:shadow-md transition-shadow relative">
+<div class="absolute top-stack-sm left-stack-sm z-10 bg-secondary-container/90 backdrop-blur-sm text-on-secondary-container px-2 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-[0_2px_8px_rgba(0,240,255,0.3)]">
+<span class="material-symbols-outlined text-[14px]">psychiatry</span> AI Recommended
+                    </div>
+<div class="aspect-square rounded-lg bg-surface-container-high overflow-hidden mb-2">
+<img alt="Product" class="w-full h-full object-cover mix-blend-multiply" data-alt="A minimalist, high-end product shot of a premium pet supplement bottle against a pristine white background. The packaging is sleek and modern, featuring clean typography and subtle orange accents. Soft, diffused lighting eliminates harsh shadows, giving the product a clean, clinical, yet approachable appearance consistent with a modern health brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUAFggkOM5rT2DDO68ZqMqhuGNObrc6uyN_SfX5zEir7NwUsBdSoJM1xap4jKkOZZd76WOuOag7Od2GwUWISSeVXyJHGrdQfcSFd-5NvVF3vudPVOZjqkC2qXJhhFEOtbqMV9thnSIQ6cFjs719-AKCe1nRlHZRk7NFNMqMxnl1HeAQiMMHeQGmmJW0xT9tXJIqxfZj_6hclrESWtvjJqtt_CFwqVjaSellyjy6leu8c8wbsokZIBk-hvWZjlwpyvJvUyg6i5TQM0"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">Cognitive Boost Chews</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$34.99</p>
+</div>
+<!-- Product 2 -->
+<div class="glass-panel rounded-xl p-stack-sm flex flex-col gap-stack-xs hover:shadow-md transition-shadow relative">
+<div class="absolute top-stack-sm left-stack-sm z-10 bg-secondary-container/90 backdrop-blur-sm text-on-secondary-container px-2 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-[0_2px_8px_rgba(0,240,255,0.3)]">
+<span class="material-symbols-outlined text-[14px]">psychiatry</span> AI Recommended
+                    </div>
+<div class="aspect-square rounded-lg bg-surface-container-high overflow-hidden mb-2">
+<img alt="Product" class="w-full h-full object-cover mix-blend-multiply" data-alt="A minimalist, high-end product shot of a specialized pet shampoo bottle. The bottle is a frosted, semi-transparent material sitting on a subtle reflective surface. A soft, cyan underlight gives the product a subtle, high-tech glow, emphasizing its advanced formulation. The overall scene is bright, clean, and highly professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-PUK-ySLIj6yt3aEvnkHA3oFS3b40YS8fsiYksu1vCnGdv36NKnZxkWqvkQavjnWWTOYvdJONgoAAqCQATWYooSRIWxFLRROq1oeN1Up7A5sieaXvNnlPO9Jr2Zij0iPcCHBLKEpgUKtdofSDX4U6cP-19dnxQr5AdZRGesjAd6Ba20dxivnTDkT0AtyMWMUYIlOD0EFf9-Yjchaw1PuHceDfHinCyyAXHhVTtyQnjXiQ1HecDDhJoOKzWSNhhtXehInEUb1ADaE"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">Derma-Care Wash</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$22.50</p>
+</div>
+<!-- Product 3 -->
+<div class="glass-panel rounded-xl p-stack-sm flex flex-col gap-stack-xs hover:shadow-md transition-shadow">
+<div class="aspect-square rounded-lg bg-surface-container-high overflow-hidden mb-2">
+<img alt="Product" class="w-full h-full object-cover mix-blend-multiply" data-alt="A beautifully styled flat lay of a modern, geometric pet bowl filled with perfectly portioned, high-quality kibble. The bowl rests on a pristine, light gray surface. Warm, natural sunlight casts soft, architectural shadows across the composition. The aesthetic is clean, ordered, and emphasizes nutritional precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpu5-onOibnSpOOJd_X1Nl2xqyfS9AGNxTQy-xvVrsL3Ao6VUQxzU-lZJARZe9CgzWfDYv6eWngom_l4-Urm8NsSceCiImfoiPxZCX18qfy2aTauJfaZH5Hf_k3iHnUYveQ-X5raU74ATNb4AYkjDeVLwcgCwwBHyI2vchrsqdX_E-Cj1IfZFkhThhSRSGAg2Ub75fAu-vT9rTDp33UMQlEyIGTJO0cpmfwUquSpBpbuxTc9vKBSCx8-81wFYXyOtFTqeOGrHbtGA"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">Metabolic Core Diet</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$55.00</p>
+</div>
+<!-- Product 4 -->
+<div class="glass-panel rounded-xl p-stack-sm flex flex-col gap-stack-xs hover:shadow-md transition-shadow md:hidden lg:flex">
+<div class="aspect-square rounded-lg bg-surface-container-high overflow-hidden mb-2">
+<img alt="Product" class="w-full h-full object-cover mix-blend-multiply" data-alt="A close-up, highly detailed shot of a smart pet collar featuring a sleek, metallic health-tracking module. The collar is resting on a smooth, white laboratory-style counter. A very faint, glowing blue diode on the module indicates it is active. The lighting is crisp and cool, highlighting the device's premium build quality and high-tech nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc2XrSC14uUhnxeYg6vnYkyXqB0VMw5Q4sBJDnTMF9QVkIn9RdCnSIRJ5t4zfCSZwnlwv8yHIylfhphoq-gNmwMlAwyY_spGbp3xQrUwRUwFtpODzJdzP3qstQ9CuBHP9h4lRMlTwCuYHa8cUwh7jZQixNrHBZEbfDxbmwWW0OfkZSPyHbISiGYS4pum-yhD7mhI2lVFfj1VXAxKu4H_VJZbr8FGUlHvqUXDP_wi2Ft-ABEcTARKWUt0LJeMCVia4DD1Ll8ORhq4M"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">Vitals Tracker Collar</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$129.99</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar JSON Component -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl rounded-t-3xl border-t border-white/30 shadow-[0_-10px_40px_rgba(0,240,255,0.05)] z-50">
+<!-- Active Tab: Home -->
+<a class="flex flex-col items-center justify-center text-orange-600 dark:text-orange-400 bg-orange-100/50 dark:bg-orange-900/30 rounded-2xl px-4 py-2 hover:text-cyan-500 dark:hover:text-cyan-400 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-plus-jakarta text-[10px] font-semibold uppercase tracking-wider">Home</span>
+</a>
+<!-- Inactive Tabs -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-cyan-500 dark:hover:text-cyan-400 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">shopping_bag</span>
+<span class="font-plus-jakarta text-[10px] font-semibold uppercase tracking-wider">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-cyan-500 dark:hover:text-cyan-400 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">medical_services</span>
+<span class="font-plus-jakarta text-[10px] font-semibold uppercase tracking-wider">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-cyan-500 dark:hover:text-cyan-400 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">pets</span>
+<span class="font-plus-jakarta text-[10px] font-semibold uppercase tracking-wider">Profiles</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-cyan-500 dark:hover:text-cyan-400 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">menu_book</span>
+<span class="font-plus-jakarta text-[10px] font-semibold uppercase tracking-wider">Advice</span>
+</a>
+</nav>
+</body></html>

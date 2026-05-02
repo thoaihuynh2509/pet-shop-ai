@@ -1,0 +1,21 @@
+keyword,intent,silo,url,page_type,priority_tier,primary_cta
+thuc an cho cho con loai nao tot,transactional,dinh-duong,/dinh-duong/thuc-an-cho-cho-con-loai-nao-tot/,comparison,P1,xem-goi-y-thuc-an
+hat cho cho con 2 thang tuoi,transactional,dinh-duong,/dinh-duong/hat-cho-cho-con-2-thang-tuoi/,collection,P1,xem-san-pham-phu-hop
+thuc an cho meo con 2 thang tuoi,transactional,dinh-duong,/dinh-duong/thuc-an-cho-meo-con-2-thang-tuoi/,collection,P1,xem-san-pham-phu-hop
+meo bo an nen cho an gi,informational,dinh-duong,/dinh-duong/meo-bo-an-nen-cho-an-gi/,guide,P1,xem-giai-phap-dinh-duong
+cach day cho di ve sinh dung cho,informational,huan-luyen,/huan-luyen/cach-day-cho-di-ve-sinh-dung-cho/,guide,P1,xem-bo-do-ve-sinh
+cach huan luyen cho con moi ve nha,informational,huan-luyen,/huan-luyen/cach-huan-luyen-cho-con-moi-ve-nha/,guide,P1,xem-checklist-nguoi-moi
+cach huan luyen meo dung khay cat,informational,huan-luyen,/huan-luyen/cach-huan-luyen-meo-dung-khay-cat/,guide,P1,xem-khay-va-cat-ve-sinh
+cat ve sinh cho meo loai nao tot,transactional,phu-kien,/phu-kien/cat-ve-sinh-cho-meo-loai-nao-tot/,comparison,P1,xem-cat-ve-sinh-ban-chay
+cat ve sinh cho meo it mui it bui,transactional,phu-kien,/phu-kien/cat-ve-sinh-cho-meo-it-mui-it-bui/,comparison,P1,xem-cat-it-mui
+khay ve sinh cho meo loai nao tot,commercial investigation,phu-kien,/phu-kien/khay-ve-sinh-cho-meo-loai-nao-tot/,comparison,P1,xem-khay-ve-sinh
+ban cao mong cho meo loai nao ben,transactional,phu-kien,/phu-kien/ban-cao-mong-cho-meo-loai-nao-ben/,comparison,P1,xem-ban-cao-mong
+bat an chong soc cho cho co tot khong,commercial investigation,phu-kien,/phu-kien/bat-an-chong-soc-cho-cho-co-tot-khong/,review,P1,xem-bat-an-goi-y
+binh nuoc tu dong cho meo,transactional,phu-kien,/phu-kien/binh-nuoc-tu-dong-cho-meo/,collection,P1,xem-binh-nuoc-tu-dong
+vong co day dat cho cho size nho,transactional,phu-kien,/phu-kien/vong-co-day-dat-cho-cho-size-nho/,collection,P1,xem-day-dat-size-nho
+sua tam cho cho da nhay cam,transactional,suc-khoe,/suc-khoe/sua-tam-cho-cho-da-nhay-cam/,review,P1,xem-sua-tam-an-toan
+sua tam cho meo khong can nuoc,transactional,suc-khoe,/suc-khoe/sua-tam-cho-meo-khong-can-nuoc/,review,P1,xem-san-pham-khong-can-nuoc
+cho bi ve re dung loai nao,transactional,suc-khoe,/suc-khoe/cho-bi-ve-re-dung-loai-nao/,review,P1,xem-giai-phap-ve-re
+treat huan luyen cho cho loai nao tot,transactional,huan-luyen,/huan-luyen/treat-huan-luyen-cho-cho-loai-nao-tot/,comparison,P1,xem-treat-huan-luyen
+day dat chest harness cho cho co tot hon vong co khong,commercial investigation,phu-kien,/phu-kien/day-dat-chest-harness-cho-cho-co-tot-hon-vong-co-khong/,comparison,P1,xem-harness-goi-y
+luoc chai long cho meo long dai,transactional,phu-kien,/phu-kien/luoc-chai-long-cho-meo-long-dai/,collection,P1,xem-luoc-chai-long

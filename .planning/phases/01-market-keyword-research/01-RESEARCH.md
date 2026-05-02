@@ -294,22 +294,21 @@ Source: Suggested scoring heuristic for planning, not an official standard. [ASS
 | A4 | The phase should generate a larger raw universe and then prune to a final priority 50. | Phase Requirements | Low; the exact raw count can change without harming the plan. |
 | A5 | A separate `trust gate` label is the best operational way to manage pet-health keywords. | Architecture Patterns / Pitfalls | Medium; another governance mechanism could work. |
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Will the team have Keyword Planner access with Google Ads billing completed?**
-   - What we know: Google requires billing information to access basic Keyword Planner features like new keyword ideas. [CITED: https://support.google.com/google-ads/answer/7337243?hl=en-EN]
-   - What's unclear: Whether that account access already exists for this project. [ASSUMED]
-   - Recommendation: Plan a fallback path (`Trends + SERP + local blueprint`) but treat it as lower-confidence research if billing access is unavailable. [ASSUMED]
+1. **Keyword Planner access status**
+   - Resolution: Planning will assume access may be unavailable at run time and therefore requires a dual-path method:
+     - Path A: `Keyword Planner + Trends + SERP`
+     - Path B fallback: `Trends + SERP + local blueprint`
+   - Execution rule: do not block Phase 1 completion if Path A is unavailable; mark confidence by source channel in dataset provenance. [VERIFIED: `.planning/ROADMAP.md`; ASSUMED]
 
-2. **Should commercial priority prefer affiliate-first or dropship-first products in Phase 1 scoring?**
-   - What we know: The project wants early monetization through affiliate and dropshipping before private label. [VERIFIED: `.planning/PROJECT.md`; VERIFIED: `.planning/ROADMAP.md`]
-   - What's unclear: Which offer model has better local sourceability for the initial product clusters. [ASSUMED]
-   - Recommendation: Add a `sourceability` column to the keyword sheet during scoring so product intent is not judged only by search demand. [ASSUMED]
+2. **Affiliate-first vs dropship-first priority**
+   - Resolution: Phase 1 scoring stays channel-agnostic at keyword level and adds explicit sourceability metadata for monetization readiness.
+   - Execution rule: include `sourceability` in notes/rationale and preserve both affiliate-friendly and dropship-friendly buyer queries in the first-wave shortlist. [VERIFIED: `.planning/PROJECT.md`; VERIFIED: `.planning/ROADMAP.md`; ASSUMED]
 
-3. **How much health content is acceptable in the initial content set?**
-   - What we know: Deep veterinary treatment content is out of scope, but basic guidance with disclaimers is allowed. [VERIFIED: `.planning/PROJECT.md`; VERIFIED: `.planning/REQUIREMENTS.md`]
-   - What's unclear: Whether a vet reviewer will be available later, which changes how aggressively health keywords should be prioritized. [ASSUMED]
-   - Recommendation: Keep health keywords in the dataset, but downgrade publication priority unless they can be framed safely as symptom triage and product-support content. [ASSUMED]
+3. **Health content boundary in initial set**
+   - Resolution: keep health-adjacent queries in the universe but enforce trust gating and conservative prioritization.
+   - Execution rule: symptom/treatment-adjacent keywords must be labeled with `trust_gate` and cannot dominate first-wave P1 output without safety framing and escalation-to-vet notes. [VERIFIED: `.planning/PROJECT.md`; VERIFIED: `.planning/REQUIREMENTS.md`]
 
 ## Environment Availability
 

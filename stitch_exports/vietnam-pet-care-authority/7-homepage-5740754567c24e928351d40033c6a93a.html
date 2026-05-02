@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetVibe VN - Empathetic Vitality for Urban Pet Families</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#8a7266",
+                        "on-secondary-fixed": "#00201f",
+                        "on-surface-variant": "#564338",
+                        "surface-variant": "#dce2f3",
+                        "surface-dim": "#d3daea",
+                        "on-primary-fixed": "#321200",
+                        "on-primary-container": "#682d00",
+                        "on-tertiary-container": "#433d38",
+                        "inverse-on-surface": "#ebf1ff",
+                        "primary": "#9a4600",
+                        "secondary-fixed": "#94f2f0",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#ebe1da",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#ff8a3d",
+                        "background": "#f9f9ff",
+                        "outline-variant": "#ddc1b3",
+                        "secondary": "#006a68",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffdbc9",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#1f1b17",
+                        "surface-container-high": "#e2e8f8",
+                        "surface-bright": "#f9f9ff",
+                        "secondary-container": "#91f0ed",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#645d58",
+                        "surface-tint": "#9a4600",
+                        "inverse-primary": "#ffb68d",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#77d6d4",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "inverse-surface": "#2a313d",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#cec5be",
+                        "on-primary-fixed-variant": "#763300",
+                        "on-secondary-fixed-variant": "#00504f",
+                        "surface-container": "#e7eefe",
+                        "surface-container-low": "#f0f3ff",
+                        "on-surface": "#151c27",
+                        "surface-container-highest": "#dce2f3",
+                        "on-background": "#151c27",
+                        "surface": "#f9f9ff",
+                        "primary-fixed-dim": "#ffb68d",
+                        "tertiary-container": "#b1a8a2",
+                        "on-secondary-container": "#006e6d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "sm": "16px",
+                        "base": "4px",
+                        "margin": "20px",
+                        "lg": "40px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined.fill { font-variation-settings: 'FILL' 1; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .ambient-shadow { box-shadow: 0 4px 24px -4px rgba(154, 70, 0, 0.06); }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-white/95 dark:bg-gray-900/95 backdrop-blur-md font-['Plus_Jakarta_Sans'] antialiased fixed top-0 w-full z-50 border-b border-gray-100 dark:border-gray-800 shadow-[0_4px_20px_-4px_rgba(255,138,61,0.08)]">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-6 py-4">
+<div class="text-2xl font-extrabold tracking-tight text-orange-500 dark:text-orange-400">PetVibe VN</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-gray-600 dark:text-gray-300 font-medium hover:text-orange-500 dark:hover:text-orange-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full px-3 py-1 active:scale-95 transition-transform text-label-md font-label-md" href="#">Shop</a>
+<a class="text-gray-600 dark:text-gray-300 font-medium hover:text-orange-500 dark:hover:text-orange-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full px-3 py-1 active:scale-95 transition-transform text-label-md font-label-md" href="#">Care Guides</a>
+<a class="text-gray-600 dark:text-gray-300 font-medium hover:text-orange-500 dark:hover:text-orange-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full px-3 py-1 active:scale-95 transition-transform text-label-md font-label-md" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-300 font-medium hover:text-orange-500 dark:hover:text-orange-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full px-3 py-1 active:scale-95 transition-transform text-label-md font-label-md" href="#">Categories</a>
+<a class="text-gray-600 dark:text-gray-300 font-medium hover:text-orange-500 dark:hover:text-orange-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full px-3 py-1 active:scale-95 transition-transform text-label-md font-label-md" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4 text-orange-500 dark:text-orange-400">
+<button class="p-2 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-2xl">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-300 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-2xl">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-[88px] pb-xl">
+<!-- Hero Section -->
+<section class="max-w-[1280px] mx-auto px-margin md:px-6 py-lg md:py-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center bg-surface-container-low rounded-xl overflow-hidden ambient-shadow">
+<div class="md:col-span-5 p-8 md:p-12 flex flex-col justify-center h-full order-2 md:order-1">
+<h1 class="text-display-lg font-display-lg text-on-surface mb-6">Chăm sóc bé yêu bằng cả trái tim.</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">Empathetic Vitality cho thú cưng thành thị. Từ dinh dưỡng cao cấp đến lời khuyên chuyên gia, tất cả vì một cuộc sống khỏe mạnh và hạnh phúc.</p>
+<div class="relative w-full max-w-md">
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface rounded-full py-4 pl-6 pr-14 focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors text-body-md font-body-md placeholder-on-surface-variant/60" placeholder="Bạn đang tìm gì cho bé yêu?" type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-on-primary p-2 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-7 h-[300px] md:h-[500px] order-1 md:order-2 w-full relative">
+<img class="absolute inset-0 w-full h-full object-cover rounded-t-xl md:rounded-l-none md:rounded-r-xl" data-alt="A highly detailed lifestyle photograph of a happy, well-groomed golden retriever sitting outdoors in a sunny urban park. The lighting is warm and inviting, casting soft shadows that highlight the dog's soft golden fur. The setting features lush green grass and softly blurred modern city architecture in the background. The mood is joyful, healthy, and premium, perfectly capturing the concept of 'Empathetic Vitality' with a bright, welcoming aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhdSjUExuSRJFGGh_U14kukCW04W2TiUNaU1BUTq_0wNPi5KesLLuySzDB0U0YWVF4Fpsw2FOxL7VKfdYxW3KyoOOmr-6Z98sJWAEEIHWVkgkrJVrf3JgqOoMVDdTviQtAYEi56fGewlRxYRmw9J_71KYmOK_XKCJH8j0aZwPEpR0e8WY6yueaurcUab6ocZ-OcAnnbrnOBU5G2xg0BYh4RdcqjheqwodBBmZ7a4xA1fc0oGx7SwcF6-Y9ux9NnnC8QCvg8mWybd4"/>
+</div>
+</div>
+</section>
+<!-- Categories Bento -->
+<section class="max-w-[1280px] mx-auto px-margin md:px-6 py-lg">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-8 text-center">Khám Phá Danh Mục</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- C1 -->
+<a class="group relative h-[300px] rounded-xl overflow-hidden ambient-shadow block bg-surface-container-lowest" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up lifestyle shot of a premium ceramic pet bowl filled with high-quality, nutritious kibble on a clean wooden floor. The lighting is bright and natural, coming from a nearby window, highlighting the texture of the food. The setting suggests a modern, tidy home environment. The mood is wholesome and healthy, emphasizing top-tier pet nutrition in a warm, minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWUJp-fN0iUweg5Hk1qFQNXmTvKWaI32UlYIpf1jz7tP0sP57LDFmc2S12cDq3LXrGWx4tt-8uSaZPmPOsmQP3kFuTIA6RsL_cFecL6ZcyaSCfxsHtJ7pCywK_F9K3m6PWWEVxWvJ-u-I9O5RX0By1N05dJEc8MaSMXJ7Zz79zyVMqDKQhfK1kneS_NVF3NPyCJqIEjzGQTVDKsFB3N4WFSLIJoZrt-KSl8eN7HU3KRJUKWq741q-7tUhDFwCr2sshSTBu1b5fR6k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block bg-primary-container text-on-primary-container text-label-sm font-label-sm px-3 py-1 rounded-full mb-2">Category</span>
+<h3 class="text-headline-md font-headline-md text-white">Dinh dưỡng</h3>
+</div>
+</a>
+<!-- C2 -->
+<a class="group relative h-[300px] rounded-xl overflow-hidden ambient-shadow block bg-surface-container-lowest" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A dynamic lifestyle photograph of a happy dog mid-run with its owner in a spacious, sunny park. The lighting is golden hour, casting long, warm shadows and highlighting the dog's energetic movement. The setting is vibrant and green, suggesting active outdoor play. The mood is energetic, joyful, and focused on healthy habits, perfectly fitting a premium training and activity theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLkdR5SJ_n4hMPMKmQwhpCis-wg45RzV0tJKfIgYopDMYGBvGlc3Gq1OZToTISemPhlW9Ta8WUgVaSJ7ycovqskeWcQLO7wG08u9rMYSow59Z80zYMOgr0nd0ttl5Veo5OrxPwtsv8-hAeuoX09kT01Q1PKPfiT2Kq91zXjefkL_73UD4qRveSaaGO4xOKs37rdDfBZl6ep8wpl1pTic1iFR2pADObdB_Oog-G07P7bTOyTWhMN0XmZd5d2oYFAtoUSxCClUdgT2w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block bg-secondary-container text-on-secondary-container text-label-sm font-label-sm px-3 py-1 rounded-full mb-2">Guide</span>
+<h3 class="text-headline-md font-headline-md text-white">Huấn luyện</h3>
+</div>
+</a>
+<!-- C3 -->
+<a class="group relative h-[300px] rounded-xl overflow-hidden ambient-shadow block bg-surface-container-lowest" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stylish flat-lay photograph of premium pet accessories, including a sleek leather collar, a colorful toy, and a stylish leash arranged neatly on a pristine white background. The lighting is soft, studio-quality, creating subtle shadows that give depth to the objects. The composition is minimalist and organized. The mood is trendy, premium, and clean, appealing to modern urban pet owners." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgCS6C5UsC5WaVTKuBPfN5lLEwVtKBGTyO19T-FfdgtUwbtGza1QwsHpo1qzSH5go-vDmLaGgqfq7wp_f_nr3zwn0QhngqE-A_kD8CWX-X6zBugsimDv6j1WfUAlNe3D3HX2Yo9aZUV0oNNfckcVM4Mn6IjdGIx3YNeLwpOOex_bZcUG8uKOXFtMlHF2IaCYdb9VTiFBRzmely9FaCmM5WVqv3tOzdH_uEPaqd9lXr-u3-LLxVJ41zCEbNEHaC8v9LAYR9Tr5gLzw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block bg-tertiary-container text-on-tertiary-container text-label-sm font-label-sm px-3 py-1 rounded-full mb-2">Shop</span>
+<h3 class="text-headline-md font-headline-md text-white">Phụ kiện</h3>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-50 dark:bg-gray-950 font-['Plus_Jakarta_Sans'] text-sm w-full rounded-t-[40px] mt-16 border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2">
+<div class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">PetVibe VN</div>
+<p class="text-gray-500 dark:text-gray-400 mb-6 max-w-sm">© 2024 PetVibe VN. Built with empathetic vitality for urban pet families.</p>
+</div>
+<div class="col-span-1">
+<h4 class="text-gray-900 dark:text-gray-100 font-semibold mb-4">Links</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li><a class="text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a></li>
+<li><a class="text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all opacity-80 hover:opacity-100" href="#">Shipping &amp; Returns</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-gray-900 dark:text-gray-100 font-semibold mb-4">Support</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all opacity-80 hover:opacity-100" href="#">Pet Health Disclaimer</a></li>
+<li><a class="text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all opacity-80 hover:opacity-100" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

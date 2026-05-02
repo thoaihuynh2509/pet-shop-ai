@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expert Blog - PawPal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#ff8a3d",
+                        "secondary-fixed": "#94f2f0",
+                        "inverse-surface": "#2a313d",
+                        "background": "#f9f9ff",
+                        "secondary": "#006a68",
+                        "on-surface-variant": "#564338",
+                        "on-secondary-container": "#006e6d",
+                        "on-background": "#151c27",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#321200",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e2e8f8",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#1f1b17",
+                        "tertiary-container": "#b1a8a2",
+                        "on-secondary-fixed-variant": "#00504f",
+                        "primary-fixed-dim": "#ffb68d",
+                        "on-surface": "#151c27",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "surface": "#f9f9ff",
+                        "secondary-container": "#91f0ed",
+                        "inverse-primary": "#ffb68d",
+                        "on-primary-container": "#682d00",
+                        "primary": "#9a4600",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#ebe1da",
+                        "surface-tint": "#9a4600",
+                        "on-tertiary-container": "#433d38",
+                        "tertiary-fixed-dim": "#cec5be",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-dim": "#d3daea",
+                        "primary-fixed": "#ffdbc9",
+                        "on-secondary-fixed": "#00201f",
+                        "outline-variant": "#ddc1b3",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary": "#645d58",
+                        "secondary-fixed-dim": "#77d6d4",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#8a7266",
+                        "surface-variant": "#dce2f3",
+                        "surface-container": "#e7eefe",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#dce2f3",
+                        "on-primary-fixed-variant": "#763300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "sm": "16px",
+                        "lg": "40px",
+                        "xs": "8px",
+                        "margin": "20px",
+                        "gutter": "24px",
+                        "base": "4px",
+                        "xl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pt-20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-sm shadow-orange-900/5">
+<div class="flex justify-between items-center h-20 px-6 md:px-12 max-w-[1280px] mx-auto">
+<a class="text-2xl font-bold text-orange-600 dark:text-orange-500 tracking-tight font-display-lg text-display-lg" href="#">PawPal</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 transition-colors font-label-md text-label-md" href="#">Services</a>
+<a class="text-orange-600 dark:text-orange-400 border-b-2 border-orange-500 pb-1 font-label-md text-label-md" href="#">Expert Blog</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 transition-colors font-label-md text-label-md" href="#">Vets</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-orange-500 transition-colors font-label-md text-label-md" href="#">Shop</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-full transition-all text-orange-500 dark:text-orange-400">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="max-w-[1280px] mx-auto px-margin md:px-12 py-lg">
+<!-- Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-xl">
+<!-- Featured Post -->
+<div class="lg:col-span-8 relative rounded-xl overflow-hidden shadow-sm shadow-primary/5 bg-surface-container-lowest">
+<div class="aspect-video relative">
+<img alt="Featured Blog Post" class="w-full h-full object-cover rounded-t-xl" data-alt="Two happy dogs running in an open green field during golden hour. The sunlight casts a warm, soft glow, fitting the vibrant and empathetic brand style. The image feels energetic and high-quality, embodying the joy of pet ownership. Bright, clear, and modern lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBMxuOHDmUu33xJfFvGjJWnxete2jrJwfIRc0BqoZlM3BlzJbHHUuuwZ4pNoiTZUi-t-sw57ndBm7gX0f3pSvjpgZQQZlgdlYfX0Odcmp89B-_bshXDMuYcKwpRm0AwqKtShYf7-aAHQMS3PjpBEnAexONewuaoiYjuz2q6YGzk105i24QbZUJVxfJ6ZsGDsdjLOcx-aTLBO94l44exeoLFyRRnD0LtPFIXnHmMkiryXvXHbZyRGBUgQj8hfKq8UJF_Ig0zOkVZos"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="inline-block px-3 py-1 mb-4 bg-primary-container text-on-primary-container rounded-full font-label-sm text-label-sm">Tin tức sự kiện</span>
+<h1 class="font-headline-lg text-headline-lg text-on-tertiary mb-2">The Ultimate Guide to Urban Dog Walking in Ho Chi Minh City</h1>
+<p class="font-body-md text-body-md text-surface-container-low mb-4 line-clamp-2">Navigating the bustling streets with your furry friend doesn't have to be stressful. Discover the best hidden parks and safe routes tailored for city dogs.</p>
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-10 h-10 rounded-full border-2 border-primary-container" data-alt="A portrait of a smiling young Asian woman with short hair, wearing a casual sweater. She looks friendly and approachable, set against a blurred, bright outdoor background. High-quality lifestyle photography fitting the warm brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0dLpoNGyMUGZOzxN-BSZSKX1D0wQQTa6M_TRxh9HbIwzt-uHVEtO_mIiFHQHnMhFTKFoCY5uUYZ4DUzPi0aaF0a3_p4w7jj6a6UMPa8zfBNejE1ODOeL04KSo1GeUX8VkgH-H3PvP-m3G5-eT-O7KKkLrH7c34L_0vkQ32QHLP3qJOVfWYklYVGCwtodZvQWTHT4kKwakVSlJwZNWS54922_euDTY5Gz19TM2oYw9yqI5o_D1Pqq1KXIxd0jRLEEymkr7jOUayi0"/>
+<div>
+<p class="font-label-md text-label-md text-on-tertiary">Mai Lin</p>
+<p class="font-label-sm text-label-sm text-surface-container-highest">Oct 12, 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Search and Quick Links -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Search Bar -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-primary/5 border border-surface-variant">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-4">Search the Blog</h2>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-container-low border border-outline-variant rounded-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant transition-colors" placeholder="Search topics, breeds, advice..." type="text"/>
+</div>
+</div>
+<!-- Trending Topics Mini -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-primary/5 border border-surface-variant flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Trending Now</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 group cursor-pointer">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim group-hover:text-primary transition-colors">01</span>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">Best Grain-Free Kibbles for Sensitive Stomachs</h4>
+</div>
+</li>
+<li class="flex items-start gap-3 group cursor-pointer">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim group-hover:text-primary transition-colors">02</span>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">How to Socialize a Rescue Cat</h4>
+</div>
+</li>
+<li class="flex items-start gap-3 group cursor-pointer">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim group-hover:text-primary transition-colors">03</span>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">Summer Hydration Tips for Active Dogs</h4>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap gap-3 mb-8 border-b border-surface-variant pb-6">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm shadow-primary/10 transition-all">Tất cả</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:bg-secondary-container hover:text-on-secondary-container font-label-md text-label-md transition-all">Review sản phẩm</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:bg-secondary-container hover:text-on-secondary-container font-label-md text-label-md transition-all">Câu chuyện cộng đồng</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:bg-secondary-container hover:text-on-secondary-container font-label-md text-label-md transition-all">Tin tức sự kiện</button>
+</div>
+<!-- Main Grid & Sidebar Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Blog Posts Grid -->
+<div class="lg:col-span-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Post Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm shadow-primary/5 border border-surface-variant overflow-hidden group hover:shadow-md transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Blog Image" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of a fluffy ginger cat resting on a soft white blanket. The lighting is soft and diffused, creating a calm and cozy atmosphere. Minimalist setting, highlighting the pet's texture and relaxed state." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFWLJXk9ha0NWRfKOnkDxrlAD-1Jq1eZkOq8ZyARGPOxNTlucTFsS2d0lyd7X23R4rGXihOGot8NDL3KRU67NIYt2_VAGSszvLAk2DgZMPs--CzqxZH632uSGHhx8u2ZdeDSr0qo8lCSltEkLwOjUvih26gfI7tl25vRgeurOhQeTT0gLYmiiGARO8O342mR6GhezWHwPtpykVWVTwLS2J5XknIdnnxOZjJ-DZ37i2GosvzE-JBIYYvPK5J16_FCrWVSH4uIsS87Y"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 mb-3 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">Review sản phẩm</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 group-hover:text-primary transition-colors">Top 5 Smart Feeders for Busy Cat Owners</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">We tested the latest automatic pet feeders. Find out which ones offer the best app integration and reliable portion control.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-label-sm text-label-sm">VT</div>
+<span class="font-label-sm text-label-sm text-on-surface">Vet. Tuan</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Oct 10</span>
+</div>
+</div>
+</div>
+<!-- Post Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm shadow-primary/5 border border-surface-variant overflow-hidden group hover:shadow-md transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Blog Image" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500" data-alt="A small, happy dog running towards the camera in a modern urban park setting. Soft daylight, clean background with subtle greenery and concrete paths. Energetic, high-quality, perfectly matching the modern pet lifestyle vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmp9sKBPn453_7ogQO0LixVxqkL3RbGwa75DNtCSNWLd18VQrrf9BPu_JywgWngKllDVp6SBiOUPz3JxM9PDhCRfykrC8Q0p7djkhbottskc_rDeywlWtNOgVR9pP99soq2WKpeTXLGhF_9wBgxRRSSlhDDz09ewSp17_8uSmhMyXbHtk3KY94rs2ska_WKuKE-xFKGHXo9raa14gcupQqibav02qIq_rQvFK_4vTR3b7khPta_gS1UgOk5aDpW0nOH4kXhljw6Hw"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 mb-3 bg-tertiary-container/30 text-on-tertiary-container rounded-full font-label-sm text-label-sm">Câu chuyện cộng đồng</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 group-hover:text-primary transition-colors">A Day in the Life of a PawPal Walker</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">Follow our top-rated dog walker, Minh, as he navigates District 1 with his pack of energetic companions.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-sm text-label-sm">HN</div>
+<span class="font-label-sm text-label-sm text-on-surface">Hoa Nguyen</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Oct 08</span>
+</div>
+</div>
+</div>
+<!-- Post Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm shadow-primary/5 border border-surface-variant overflow-hidden group hover:shadow-md transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Blog Image" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a modern veterinary clinic setting. A stethoscope resting next to a dog paw on a clean, light-colored examination table. Professional, clean, reassuring lighting. Conveys trust and expert care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmhEiyXP_71kRMaYBKr9_eLkyWrEy1Ny9RLb5ylBf5BdRckn1YqlO6qXLcRW_0B7kwa07fHS3bhUsOGADUu9Dbhy3ZlNkjumUDbX3ZOyWvsodrIWMxclDFDAYEE6-qixIcUWJFiWIT6XVJX6hJmrL7GOWiZjpkBR3mPNPCf-JXR5f5msq72DdbRUBPFTXhAPKBGJrWYQYys64Vr7mZ0rhVog813VIxTJ8C5pNgwC4FaNpsdiHbckq0D4SEL77jd2_5KvG6AXwRJt4"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 mb-3 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">Review sản phẩm</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 group-hover:text-primary transition-colors">Essential First Aid Kit for Pet Parents</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">Every pet home needs a dedicated first aid kit. Here is a veterinarian-approved checklist of what to include.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-label-sm text-label-sm">VT</div>
+<span class="font-label-sm text-label-sm text-on-surface">Vet. Tuan</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Oct 05</span>
+</div>
+</div>
+</div>
+<!-- Post Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm shadow-primary/5 border border-surface-variant overflow-hidden group hover:shadow-md transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Blog Image" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500" data-alt="A group of diverse people gathered in a bright, modern indoor space, smiling and interacting with several dogs. It looks like a community pet event. Vibrant colors, well-lit, conveying a sense of community and happiness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzJc7EqWGcTABL-Ly_VlsJ-xNt9T8skl3W_WbyDXYiSEVg_hGqn0QWlarz5EcvINtY94ZcY3mUxkEb_z9-0dsK108M2RoMN-DJrFnsuCQy4UG60dNFR0smEHraEmmrqH1hjdlBzN2DJ-uHAGIucw3xKowiLxn2aBJR5el5DvMrzrUws62Vd62qahS-pLOxJal93dB_RhaF7GDGPzqbQZtC5glzqSMdnIRKYZAX_nClFaj8UPOXfD9L-MZ0WoM9pn1WTRc1KiAhn_w"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 mb-3 bg-primary-container text-on-primary-container rounded-full font-label-sm text-label-sm">Tin tức sự kiện</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 group-hover:text-primary transition-colors">Upcoming PawPal Community Meetup</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">Join us this weekend at Thao Dien Park for our monthly pet meetup. Games, free checkups, and treats!</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-sm text-label-sm">PP</div>
+<span class="font-label-sm text-label-sm text-on-surface">PawPal Team</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Oct 01</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-10 text-center">
+<button class="px-8 py-3 rounded-full border-2 border-primary text-primary font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors">Load More Posts</button>
+</div>
+</div>
+<!-- Sidebar -->
+<aside class="lg:col-span-4 flex flex-col gap-8">
+<!-- Popular Tags -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-primary/5 border border-surface-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">label</span>
+                        Popular Tags
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#DogTraining</span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#CatNutrition</span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#PuppyCare</span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#SeniorPets</span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#GroomingTips</span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm cursor-pointer hover:bg-surface-variant transition-colors">#PetHealth</span>
+</div>
+</div>
+<!-- Newsletter CTA -->
+<div class="bg-primary text-on-primary p-8 rounded-xl shadow-sm shadow-primary/20 relative overflow-hidden">
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-2xl"></div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4 text-primary-fixed">mail</span>
+<h3 class="font-headline-md text-headline-md mb-2">Join the Pack</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mb-6">Get weekly expert tips, heartwarming stories, and exclusive offers delivered straight to your inbox.</p>
+<form class="flex flex-col gap-3">
+<input class="w-full px-4 py-3 bg-on-primary text-on-surface rounded-md focus:outline-none focus:ring-2 focus:ring-secondary font-body-sm text-body-sm" placeholder="Your email address" type="email"/>
+<button class="w-full px-4 py-3 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-on-secondary-container transition-colors shadow-sm shadow-black/10" type="button">Subscribe Now</button>
+</form>
+<p class="font-label-sm text-label-sm text-primary-fixed-dim mt-4 text-center">No spam. Unsubscribe anytime.</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-6 md:px-12 mt-20 border-t border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-950">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1280px] mx-auto">
+<div>
+<h4 class="text-xl font-bold text-gray-900 dark:text-white mb-4 font-headline-sm text-headline-sm">PawPal</h4>
+<p class="font-body-sm text-body-sm text-gray-500 dark:text-gray-400">© 2024 PawPal Pet Care. All rights reserved.</p>
+</div>
+<div>
+<a class="block text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all font-body-sm text-body-sm mb-2" href="#">About Us</a>
+<a class="block text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all font-body-sm text-body-sm mb-2" href="#">Privacy Policy</a>
+</div>
+<div>
+<a class="block text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all font-body-sm text-body-sm mb-2" href="#">Contact Support</a>
+<a class="block text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all font-body-sm text-body-sm mb-2" href="#">Terms of Service</a>
+</div>
+<div>
+<a class="block text-gray-500 dark:text-gray-400 hover:text-orange-500 hover:underline transition-all font-body-sm text-body-sm mb-2" href="#">Newsletter Signup</a>
+</div>
+</div>
+</footer>
+</body></html>

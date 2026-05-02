@@ -1,0 +1,19 @@
+{
+  "name": "petcare-vietnam-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate:drafts": "node scripts/generate-drafts.mjs",
+    "audit:drafts": "node scripts/audit-drafts.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.14.0",
+    "next": "^16.2.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-icons": "^5.6.0"
+  }
+}

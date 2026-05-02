@@ -1,0 +1,37 @@
+week,publish_date,content_type,target_url,keyword,intent,cta_target
+1,2026-05-04,pillar,/dinh-duong/,thuc an cho cho meo,informational,/san-pham/
+1,2026-05-06,guide,/dinh-duong/meo-bo-an-nen-cho-an-gi/,meo bo an nen cho an gi,informational,/review/
+1,2026-05-08,comparison,/phu-kien/cat-ve-sinh-cho-meo-loai-nao-tot/,cat ve sinh cho meo loai nao tot,transactional,/san-pham/
+2,2026-05-11,guide,/huan-luyen/cach-day-cho-di-ve-sinh-dung-cho/,cach day cho di ve sinh dung cho,informational,/phu-kien/
+2,2026-05-13,comparison,/phu-kien/khay-ve-sinh-cho-meo-loai-nao-tot/,khay ve sinh cho meo loai nao tot,commercial investigation,/san-pham/
+2,2026-05-15,review,/suc-khoe/sua-tam-cho-cho-da-nhay-cam/,sua tam cho cho da nhay cam,transactional,/san-pham/
+3,2026-05-18,guide,/huan-luyen/cach-huan-luyen-cho-con-moi-ve-nha/,cach huan luyen cho con moi ve nha,informational,/phu-kien/
+3,2026-05-20,collection,/dinh-duong/thuc-an-cho-meo-con-2-thang-tuoi/,thuc an cho meo con 2 thang tuoi,transactional,/san-pham/
+3,2026-05-22,comparison,/huan-luyen/treat-huan-luyen-cho-cho-loai-nao-tot/,treat huan luyen cho cho loai nao tot,transactional,/san-pham/
+4,2026-05-25,pillar,/phu-kien/,phu kien cho cho meo,informational,/review/
+4,2026-05-27,comparison,/phu-kien/ban-cao-mong-cho-meo-loai-nao-ben/,ban cao mong cho meo loai nao ben,transactional,/san-pham/
+4,2026-05-29,guide,/huan-luyen/cach-huan-luyen-meo-dung-khay-cat/,cach huan luyen meo dung khay cat,informational,/phu-kien/
+5,2026-06-01,review,/phu-kien/bat-an-chong-soc-cho-cho-co-tot-khong/,bat an chong soc cho cho co tot khong,commercial investigation,/san-pham/
+5,2026-06-03,comparison,/phu-kien/day-dat-chest-harness-cho-cho-co-tot-hon-vong-co-khong/,day dat chest harness cho cho co tot hon vong co khong,commercial investigation,/san-pham/
+5,2026-06-05,review,/suc-khoe/sua-tam-cho-meo-khong-can-nuoc/,sua tam cho meo khong can nuoc,transactional,/san-pham/
+6,2026-06-08,pillar,/huan-luyen/,huan luyen cho meo,informational,/review/
+6,2026-06-10,collection,/phu-kien/binh-nuoc-tu-dong-cho-meo/,binh nuoc tu dong cho meo,transactional,/san-pham/
+6,2026-06-12,collection,/phu-kien/luoc-chai-long-cho-meo-long-dai/,luoc chai long cho meo long dai,transactional,/san-pham/
+7,2026-06-15,guide,/suc-khoe/cho-bi-non-vang-phai-lam-sao/,cho bi non vang phai lam sao,informational,/review/
+7,2026-06-17,review,/suc-khoe/cho-bi-ve-re-dung-loai-nao/,cho bi ve re dung loai nao,transactional,/san-pham/
+7,2026-06-19,guide,/suc-khoe/cho-bi-tieu-chay-co-nen-doi-hat-khong/,cho bi tieu chay co nen doi hat khong,informational,/dinh-duong/
+8,2026-06-22,pillar,/suc-khoe/,suc khoe cho meo,informational,/review/
+8,2026-06-24,comparison,/phu-kien/cat-ve-sinh-cho-meo-it-mui-it-bui/,cat ve sinh cho meo it mui it bui,transactional,/san-pham/
+8,2026-06-26,collection,/phu-kien/vong-co-day-dat-cho-cho-size-nho/,vong co day dat cho cho size nho,transactional,/san-pham/
+9,2026-06-29,guide,/huan-luyen/meo-cao-sofa-phai-lam-sao/,meo cao sofa phai lam sao,informational,/phu-kien/
+9,2026-07-01,guide,/suc-khoe/meo-bi-tieu-chay-nen-an-gi/,meo bi tieu chay nen an gi,informational,/dinh-duong/
+9,2026-07-03,review,/dinh-duong/thuc-an-cho-cho-bi-di-ung/,thuc an cho cho bi di ung,commercial investigation,/san-pham/
+10,2026-07-06,guide,/huan-luyen/cach-cat-mong-meo-tai-nha/,cach cat mong meo tai nha,informational,/phu-kien/
+10,2026-07-08,review,/dinh-duong/pate-cho-meo-tang-can/,pate cho meo tang can,commercial investigation,/san-pham/
+10,2026-07-10,guide,/suc-khoe/cach-ve-sinh-tai-cho-cho-tai-nha/,cach ve sinh tai cho cho tai nha,informational,/suc-khoe/
+11,2026-07-13,guide,/dinh-duong/cach-doi-thuc-an-cho-cho-khong-bi-roi-loan-tieu-hoa/,cach doi thuc an cho cho khong bi roi loan tieu hoa,informational,/dinh-duong/
+11,2026-07-15,review,/suc-khoe/meo-bi-nam-da-dung-thuoc-gi/,meo bi nam da dung thuoc gi,commercial investigation,/review/
+11,2026-07-17,guide,/suc-khoe/dau-hieu-cho-can-di-bac-si-thu-y-gap/,dau hieu cho can di bac si thu y gap,informational,/suc-khoe/
+12,2026-07-20,comparison,/dinh-duong/hat-cho-meo-long-ngan-loai-nao-tot/,hat cho meo long ngan loai nao tot,commercial investigation,/san-pham/
+12,2026-07-22,collection,/dinh-duong/snack-thuong-cho-cho-de-huan-luyen/,snack thuong cho cho de huan luyen,transactional,/san-pham/
+12,2026-07-24,guide,/huan-luyen/cach-day-cho-ngung-sua-dem/,cach day cho ngung sua dem,informational,/huan-luyen/

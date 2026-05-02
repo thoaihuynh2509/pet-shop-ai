@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetVibe VN - Chi tiết Sản phẩm</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eaedff",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#dae2fd",
+                    "on-primary-fixed-variant": "#763300",
+                    "surface-variant": "#dae2fd",
+                    "outline": "#8a7266",
+                    "tertiary": "#494bd6",
+                    "secondary-fixed-dim": "#00dbe9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "on-secondary-fixed": "#002022",
+                    "outline-variant": "#ddc1b3",
+                    "primary-fixed": "#ffdbc9",
+                    "surface-dim": "#d2d9f4",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "surface-container-low": "#f2f3ff",
+                    "on-tertiary-container": "#2420b6",
+                    "tertiary-fixed": "#e1e0ff",
+                    "surface-tint": "#9a4600",
+                    "primary": "#9a4600",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#00eefc",
+                    "inverse-primary": "#ffb68d",
+                    "on-primary-container": "#682d00",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "surface": "#faf8ff",
+                    "primary-fixed-dim": "#ffb68d",
+                    "on-surface": "#131b2e",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f54",
+                    "tertiary-container": "#9da0ff",
+                    "on-tertiary-fixed": "#07006c",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e2e7ff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#321200",
+                    "inverse-on-surface": "#eef0ff",
+                    "secondary": "#006970",
+                    "on-surface-variant": "#564338",
+                    "on-secondary-container": "#00686f",
+                    "on-background": "#131b2e",
+                    "inverse-surface": "#283044",
+                    "background": "#faf8ff",
+                    "primary-container": "#ff8a3d",
+                    "secondary-fixed": "#7df4ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-xs": "4px",
+                    "container-max": "1280px",
+                    "margin-desktop": "48px",
+                    "stack-lg": "48px",
+                    "unit": "8px",
+                    "stack-md": "24px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { background-color: #faf8ff; } /* surface */
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .ai-glow {
+            box-shadow: 0 0 24px rgba(0, 238, 252, 0.15); /* secondary-container */
+        }
+        /* Hide scrollbar for gallery */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="text-on-surface antialiased flex flex-col min-h-screen">
+<!-- TopAppBar (From JSON) -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.05)] font-['Plus_Jakarta_Sans'] antialiased">
+<div class="flex justify-between items-center px-6 py-3 w-full max-w-[1280px] mx-auto">
+<!-- Brand -->
+<div class="text-xl font-extrabold tracking-tight text-primary-container active:scale-95 transition-transform duration-200">
+                PetVibe VN
+            </div>
+<!-- Desktop Nav Links (Hidden on Mobile) -->
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary-container transition-colors duration-300" href="#">Trang chủ</a>
+<a class="text-primary-container font-label-md text-label-md font-bold transition-colors duration-300" href="#">Cửa hàng</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary-container transition-colors duration-300" href="#">Dịch vụ</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary-container transition-colors duration-300" href="#">Hồ sơ</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary-container transition-colors duration-300" href="#">Lời khuyên</a>
+</nav>
+<!-- Search & Actions -->
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container-low rounded-full px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-outline text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface placeholder:text-outline w-48 py-0" placeholder="Tìm kiếm sức khỏe..." type="text"/>
+</div>
+<button class="text-on-surface-variant hover:bg-orange-50 transition-colors duration-300 p-2 rounded-full active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:bg-orange-50 transition-colors duration-300 p-2 rounded-full active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">psychology</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[80px] pb-[100px] md:pb-[48px] px-margin-mobile md:px-margin-desktop max-w-[1280px] w-full mx-auto space-y-stack-lg">
+<!-- Breadcrumb -->
+<nav class="flex text-on-surface-variant font-label-sm text-label-sm mt-6">
+<a class="hover:text-primary-container" href="#">Cửa hàng</a>
+<span class="mx-2 text-outline-variant">/</span>
+<a class="hover:text-primary-container" href="#">Dinh dưỡng &amp; Bổ sung</a>
+<span class="mx-2 text-outline-variant">/</span>
+<span class="text-on-surface">Công thức Hỗ trợ Xương khớp Sinh học</span>
+</nav>
+<!-- Section 1: Hero Gallery & Smart Buying (Bento Layout) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Futuristic Gallery (Left) -->
+<div class="lg:col-span-7 flex flex-col gap-unit">
+<!-- Main Image -->
+<div class="relative w-full aspect-square md:aspect-[4/3] rounded-xl overflow-hidden glass-panel group">
+<img alt="Premium dog supplement bottle" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuqZD5K1yJz-YfZvy_xNSv9eA3eeyruLEIn2R9QTuttCBfAN3xQAAZKfseDdauTwYxbYQstOYIMTcjq1Yc1mnSmlUZHxnO57MIkexHVf3wEWFDEEPmjqFKBEM7xJbJfn7MfGSU8ko2DQ3h9VDTWZZsJmZ_kcKOEk9qGob-fKW7vaWTUbYYmHaE9WCgoaAEK11iTonIgfPrQlKuoGD0elXTnKvrUaZ3412IxHOh4962L8eDyWS0Sw5-JQGmoOx_aFpca3Az04iUTas"/>
+<!-- AI Scan Overlay (Decorative) -->
+<div class="absolute inset-0 bg-gradient-to-b from-secondary-container/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<div class="absolute top-4 left-4 bg-white/80 backdrop-blur-md rounded-full px-3 py-1 flex items-center gap-2 shadow-sm border border-white/40">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface">Đã kiểm định</span>
+</div>
+</div>
+<!-- Thumbnails -->
+<div class="flex gap-unit overflow-x-auto no-scrollbar pb-2">
+<div class="w-24 h-24 rounded-lg overflow-hidden border-2 border-primary-container cursor-pointer flex-shrink-0">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgyPsohbwC-WQjWzIlh6jTjjbiICrWGtQ7x14G_UilPu3TAXisPTVuQO2_t__mD4JrZX-L6VSwdCUwr9U0idSqVbRwsXCQoWyiWjurAWM5R2xHKj4wAu4o72Mpa_8WQp6zr5kRAjnGwjnz7NW06CIjlXk0M0Lj6ztafNN6OcmPuEn32njMdEnfIzb1Mvzr6EgrDT5JDgC3BqaiqQVKB7iShJVkPXLazTwVvZIOhy5fe3gqg9kuk18_H1oXEI5DZ7S_GWRPDT6n-Bo"/>
+</div>
+<div class="w-24 h-24 rounded-lg overflow-hidden border border-outline-variant opacity-60 hover:opacity-100 transition-opacity cursor-pointer flex-shrink-0">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIw1jMCqfr50I3A1Ic8PMS4d7r2eDNBKQF2y_wQMv77bpzsWyXdhc_KFrNt08YTJF_TagDdekcrID513y6WGGhN63U0k0cX2UD_pbctkkn0J5_NCYkPaUFQG0JRD-qFQhW2JlBsCaUQKsBD4belw-pnGR9bzy2Ir9Gug21_r2ZS5FUiFvRKH67UtgfMIkY5S4pLdU4KL0fNJ1TpGTNO59uAT2ovJK3icEnwpDnd8QRbesIiEL5NwfcsojVSeU-kMfC2OcrY6gZrsQ"/>
+</div>
+<div class="w-24 h-24 rounded-lg overflow-hidden border border-outline-variant opacity-60 hover:opacity-100 transition-opacity cursor-pointer flex-shrink-0">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGMoBRdr7nZU9lWcFmwNQxOcTwoHE2RSwGlnbceunSJoNQUWxxqugAvkC1ml1j-k4Piif17gFnnGziDYs9hpF_PkIo2DYnjabdtTkHtVpzz4G-TV6349mxUPNkNFDpX5UR5qMcSolFPEJCggE7J6WS2X9tEy2ysnQQYMNHNBR7ALcXd5A68J5TZXlDxEvlrHIBjuTd2iIdnYY9R3h8P_1wVwqp-UA5cv-tm58-CO8qUiUDfGtkwhn-o1nbwu4riQY4Kspl1rJ42NM"/>
+</div>
+</div>
+</div>
+<!-- Product Info & Buying (Right) -->
+<div class="lg:col-span-5 flex flex-col gap-stack-md">
+<!-- Title & Badge -->
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-secondary-container/20 text-secondary-fixed-dim border border-secondary-container/30 px-2 py-1 rounded text-[10px] font-bold tracking-wider uppercase">Công thức AI</span>
+<div class="flex items-center text-primary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(128 Đánh giá)</span>
+</div>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-2">Công thức Hỗ trợ Xương khớp Sinh học</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Ma trận di động tiên tiến sử dụng AI dự đoán để cân bằng glucosamine, chondroitin và các thảo dược nhắm mục tiêu để tối ưu hóa tuổi thọ xương khớp của chó.</p>
+</div>
+<!-- Price -->
+<div class="flex items-end gap-3">
+<span class="font-headline-xl text-headline-xl text-primary-container">1.200.000đ</span>
+<span class="font-body-md text-body-md text-on-surface-variant pb-2 line-through">1.500.000đ</span>
+</div>
+<!-- Smart Buying Options -->
+<div class="flex flex-col gap-unit">
+<!-- Option 1: Subscription (Active) -->
+<label class="glass-panel rounded-xl p-4 cursor-pointer border-primary-container relative overflow-hidden flex items-start gap-4">
+<div class="absolute inset-0 bg-primary-container/5 pointer-events-none"></div>
+<input checked="" class="mt-1 text-primary-container focus:ring-primary-container" name="buying_option" type="radio"/>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface">Nạp lại tự động dự đoán</span>
+<span class="bg-primary-container text-white px-2 py-0.5 rounded text-[10px] font-bold">Tiết kiệm 20%</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">AI theo dõi liều lượng thú cưng của bạn và tự động giao hàng khi sắp hết. Giao hàng mỗi ~30 ngày.</p>
+</div>
+</label>
+<!-- Option 2: One-time -->
+<label class="glass-panel rounded-xl p-4 cursor-pointer border-outline-variant hover:border-outline transition-colors flex items-start gap-4">
+<input class="mt-1 text-primary-container focus:ring-primary-container" name="buying_option" type="radio"/>
+<div class="flex-grow">
+<span class="font-label-md text-label-md text-on-surface block mb-1">Mua một lần</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Giao hàng tiêu chuẩn không có quyền lợi đăng ký.</p>
+</div>
+</label>
+</div>
+<!-- CTA -->
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary-container hover:bg-primary-container/90 text-white font-label-md text-label-md py-4 rounded-xl shadow-[0_4px_15px_rgba(255,138,61,0.3)] transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+                    Thêm vào giỏ - 1.200.000đ
+                </button>
+<button class="w-full bg-[#ee4d2d] hover:bg-[#ee4d2d]/90 text-white font-label-md text-label-md py-4 rounded-xl shadow-[0_4px_15px_rgba(238,77,45,0.3)] transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+                    Mua ngay trên Shopee
+                </button>
+</div>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> Miễn phí giao hàng cho lịch trình tối ưu hóa bằng AI.
+                </p>
+</div>
+</section>
+<!-- Section 2: Dr. Paws AI Verdict -->
+<section class="w-full">
+<div class="glass-panel ai-glow rounded-xl p-6 md:p-8 relative overflow-hidden">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- AI Identity -->
+<div class="md:col-span-4 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-md">
+<img alt="Bác sĩ AI" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLiYHfiRNU1nisOY4EGyQnYc-DYmIPKoBan7atTj1rgK1w_4x3X_v7f7zqZTO4VpNLMsrVmtO9p3jcG7_1cwCzNVWfx0gnql2q1Y30byjObhmCu4AmyQp3ftcPcDGO6esS9WNY7GMDL8rgI_V1cm03Idxa6zjqB_-wiiFAbA8kmwqMb5r40Oe57rI65LI3u_is8KAj5Mi-kKONcVaLhBZDisD7KYess24HN80CKSARq1iECZOVoKhDIzGwtdieznmRjmj1oI3rm0s"/>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Nhận định từ Bác sĩ AI</h2>
+<p class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase tracking-widest">Đang phân tích hồ sơ: Max</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant border-l-2 border-secondary-container pl-4">
+                            Dựa trên giống (Golden Retriever), tuổi (7 tuổi) và nhật ký hoạt động gần đây từ vòng cổ thông minh của Max, công thức này được khuyến nghị cao.
+                        </p>
+</div>
+<!-- AI Insights -->
+<div class="md:col-span-8 flex flex-col gap-4">
+<!-- Insight Chips -->
+<div class="flex flex-wrap gap-2">
+<div class="bg-secondary-container/10 border border-secondary-container/30 text-on-surface-variant px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">monitor_heart</span>
+                                Phù hợp với Mức độ hoạt động
+                            </div>
+<div class="bg-secondary-container/10 border border-secondary-container/30 text-on-surface-variant px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">skeleton</span>
+                                Nguy cơ giống: Chứng loạn sản
+                            </div>
+<div class="bg-secondary-container/10 border border-secondary-container/30 text-on-surface-variant px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">scale</span>
+                                Hỗ trợ Quản lý cân nặng
+                            </div>
+</div>
+<!-- Graph Mockup -->
+<div class="bg-surface-container-low rounded-lg p-4 border border-outline-variant flex flex-col gap-2">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-on-surface">Dự đoán quỹ đạo di động</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">12 tháng tới</span>
+</div>
+<!-- Minimalist Line Chart Representation -->
+<div class="h-24 relative w-full border-b border-l border-outline-variant flex items-end pt-4 pr-2">
+<!-- Baseline curve -->
+<svg class="absolute bottom-0 left-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0,80 Q50,70 100,50" fill="none" stroke="#ddc1b3" stroke-dasharray="4" stroke-width="2"></path>
+</svg>
+<!-- AI optimized curve -->
+<svg class="absolute bottom-0 left-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0,80 Q30,40 100,20" fill="none" stroke="#00dbe9" stroke-width="3"></path>
+<!-- Gradient fill under line -->
+<path d="M0,80 Q30,40 100,20 L100,100 L0,100 Z" fill="url(#ai-gradient)" opacity="0.2"></path>
+<defs>
+<lineargradient id="ai-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#00eefc" stop-opacity="1"></stop>
+<stop offset="100%" stop-color="#00eefc" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Labels -->
+<div class="absolute top-2 right-2 flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-secondary-container"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Có Công thức</span>
+</div>
+<div class="absolute top-8 right-2 flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Không có</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: AI-Driven Comparison -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-headline-lg text-headline-lg text-on-surface text-center">Ma trận Công thức</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center max-w-2xl mx-auto">Xem cách công thức cân bằng AI của chúng tôi so sánh với các lựa chọn thay thế trên thị trường dựa trên tỷ lệ hấp thụ biomarker.</p>
+<div class="overflow-x-auto w-full pb-4">
+<table class="w-full text-left border-collapse min-w-[600px]">
+<thead>
+<tr class="border-b border-outline-variant">
+<th class="font-label-md text-label-md text-on-surface-variant p-4 w-1/3">Chỉ số sinh học chính</th>
+<th class="font-label-md text-label-md text-primary-container p-4 bg-primary-container/5 rounded-t-lg text-center w-1/3">Sinh học PetVibe</th>
+<th class="font-label-md text-label-md text-on-surface-variant p-4 text-center w-1/3">Bổ sung Tiêu chuẩn</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<tr class="border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="p-4 text-on-surface">Hiệu quả Hấp thụ</td>
+<td class="p-4 text-center bg-primary-container/5">
+<span class="bg-secondary-container/20 text-secondary-fixed-dim px-2 py-1 rounded font-bold">94%</span>
+</td>
+<td class="p-4 text-center text-on-surface-variant">45-60%</td>
+</tr>
+<tr class="border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="p-4 text-on-surface">Điều chỉnh liều lượng dự đoán</td>
+<td class="p-4 text-center bg-primary-container/5">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+</td>
+<td class="p-4 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-outline-variant">cancel</span>
+</td>
+</tr>
+<tr class="border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="p-4 text-on-surface">Phức hợp Chondroitin Hoạt tính</td>
+<td class="p-4 text-center bg-primary-container/5 font-semibold text-on-surface">800mg / liều</td>
+<td class="p-4 text-center text-on-surface-variant">400mg / liều</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-4 text-on-surface">Đồng bộ thiết bị đeo AI</td>
+<td class="p-4 text-center bg-primary-container/5 rounded-b-lg">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+</td>
+<td class="p-4 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-outline-variant">cancel</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (From JSON) - Mobile Only -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl z-50 rounded-t-3xl shadow-[0_-8px_30px_rgba(255,138,61,0.1)]">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-orange-400 dark:hover:text-orange-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium font-['Plus_Jakarta_Sans'] mt-1">Trang chủ</span>
+</a>
+<!-- Shop (Active) -->
+<a class="flex flex-col items-center justify-center text-orange-500 dark:text-orange-400 bg-orange-500/10 rounded-2xl px-3 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="text-[10px] font-medium font-['Plus_Jakarta_Sans'] mt-1">Cửa hàng</span>
+</a>
+<!-- Services -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-orange-400 dark:hover:text-orange-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">medical_services</span>
+<span class="text-[10px] font-medium font-['Plus_Jakarta_Sans'] mt-1">Dịch vụ</span>
+</a>
+<!-- Profiles -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-orange-400 dark:hover:text-orange-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">pets</span>
+<span class="text-[10px] font-medium font-['Plus_Jakarta_Sans'] mt-1">Hồ sơ</span>
+</a>
+<!-- Advice -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-orange-400 dark:hover:text-orange-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">lightbulb</span>
+<span class="text-[10px] font-medium font-['Plus_Jakarta_Sans'] mt-1">Lời khuyên</span>
+</a>
+</nav>
+<!-- Footer (From JSON) -->
+<footer class="w-full bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 pb-24 md:pb-0">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto">
+<div class="text-lg font-bold text-orange-500 mb-6 md:mb-0">
+                PetVibe VN
+            </div>
+<nav class="flex flex-wrap justify-center gap-6 mb-6 md:mb-0 font-['Plus_Jakarta_Sans'] text-sm">
+<a class="text-slate-400 hover:text-orange-500 transition-colors underline-offset-4 hover:underline" href="#">Bảo mật</a>
+<a class="text-slate-400 hover:text-orange-500 transition-colors underline-offset-4 hover:underline" href="#">Điều khoản</a>
+<a class="text-slate-400 hover:text-orange-500 transition-colors underline-offset-4 hover:underline" href="#">Hỗ trợ</a>
+<a class="text-slate-400 hover:text-orange-500 transition-colors underline-offset-4 hover:underline" href="#">Cộng đồng</a>
+</nav>
+<div class="font-['Plus_Jakarta_Sans'] text-sm text-slate-400">
+                © 2024 PetVibe VN. Nền tảng Sức khỏe Thú cưng Dự đoán.
+            </div>
+</div>
+</footer>
+</body></html>

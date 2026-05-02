@@ -1,0 +1,19 @@
+{
+  "project_id": "2740766376470677062",
+  "project_title": "Vietnam Pet Care Authority",
+  "design_system_instance_id": "asset-stub-assets-af2606fe1a374616a9bd38249cc85c21-1777643748646",
+  "design_theme": {
+    "bodyFont": "PLUS_JAKARTA_SANS",
+    "bodyFontFamily": "Plus Jakarta Sans",
+    "headlineFont": "PLUS_JAKARTA_SANS",
+    "headlineFontFamily": "Plus Jakarta Sans",
+    "labelFont": "PLUS_JAKARTA_SANS",
+    "labelFontFamily": "Plus Jakarta Sans",
+    "customColor": "#FF8A3D",
+    "overridePrimaryColor": "#FF8A3D",
+    "overrideSecondaryColor": "#4FB0AE",
+    "overrideTertiaryColor": "#FFF4ED",
+    "overrideNeutralColor": "#6B7280",
+    "roundness": "ROUND_EIGHT"
+  }
+}
